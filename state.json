@@ -265,7 +265,8 @@
   "https://gymnasticscoaching.com/2026/11/26/happy-american-thanksgiving-2/",
   "https://doi.org/10.3390/bioengineering13111343",
   "https://thegymter.net/2026/11/26/2026-voronin-cup-mens-results/",
-  "https://doi.org/10.1111/sms.70135"
+  "https://doi.org/10.1111/sms.70135",
+  "https://gymnasticscoaching.com/2026/11/28/college-gym-news-ncaa-27-preseason-poll/"
  ],
  "offset": 703888960,
  "drafts": {
@@ -487,7 +488,7 @@
    "media": false
   },
   "2026-11-28_isha": {
-   "status": "pending",
+   "status": "published",
    "link": "https://gymnasticscoaching.com/2026/11/28/college-gym-news-ncaa-27-preseason-poll/",
    "site": "https://www.gymnasticscoaching.com/feed/",
    "title": "College Gym News NCAA ’27 Preseason Poll",
@@ -503,7 +504,7 @@
    "media": true
   }
  },
- "last_site": "europepmc",
+ "last_site": "https://www.gymnasticscoaching.com/feed/",
  "prayer_times": {
   "2026-11-27": {
    "Fajr": "05:47",
