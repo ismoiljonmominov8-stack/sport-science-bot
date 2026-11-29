@@ -266,7 +266,8 @@
   "https://doi.org/10.3390/bioengineering13111343",
   "https://thegymter.net/2026/11/26/2026-voronin-cup-mens-results/",
   "https://doi.org/10.1111/sms.70135",
-  "https://gymnasticscoaching.com/2026/11/28/college-gym-news-ncaa-27-preseason-poll/"
+  "https://gymnasticscoaching.com/2026/11/28/college-gym-news-ncaa-27-preseason-poll/",
+  "https://doi.org/10.3389/fspor.2025.1627059"
  ],
  "offset": 703888960,
  "drafts": {
@@ -486,7 +487,7 @@
    "media": true
   },
   "2026-11-29_fajr": {
-   "status": "pending",
+   "status": "published",
    "link": "https://doi.org/10.3389/fspor.2025.1627059",
    "site": "europepmc",
    "title": "Relationship between knee isokinetic muscle strength and countermovement jump height among elite male gymnasts",
@@ -502,7 +503,7 @@
    "media": true
   }
  },
- "last_site": "https://www.gymnasticscoaching.com/feed/",
+ "last_site": "europepmc",
  "prayer_times": {
   "2026-11-28": {
    "Fajr": "05:48",
