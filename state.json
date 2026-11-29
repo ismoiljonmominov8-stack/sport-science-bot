@@ -502,6 +502,21 @@
    "auto": true,
    "created": "2026-11-29T11:14:08.697950+05:00",
    "media": true
+  },
+  "2026-11-29_asr": {
+   "status": "pending",
+   "link": "https://doi.org/10.1186/s13102-025-01291-3",
+   "site": "europepmc",
+   "title": "Circulating growth hormone, cortisol and testosterone in relation to vitamin D status: influence of lower and upper body wingate anaerobic test in elite artistic gymnasts",
+   "preview_ids": [
+    1371
+   ],
+   "button_id": 1372,
+   "publish_at": "2026-11-29T14:37:00+05:00",
+   "label": "Asr (14:37)",
+   "auto": true,
+   "created": "2026-11-29T13:53:18.059500+05:00",
+   "media": false
   }
  },
  "last_site": "https://www.thegymter.net/feed/",
