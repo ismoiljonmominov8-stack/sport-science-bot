@@ -510,6 +510,21 @@
    "auto": true,
    "created": "2026-11-30T11:25:15.779468+05:00",
    "media": true
+  },
+  "2026-11-30_asr": {
+   "status": "pending",
+   "link": "https://doi.org/10.1097/md.0000000000043672",
+   "site": "europepmc",
+   "title": "Validated tools used to assess musculoskeletal injuries in competitive rhythmic gymnasts: A systematic review",
+   "preview_ids": [
+    1394
+   ],
+   "button_id": 1395,
+   "publish_at": "2026-11-30T14:37:00+05:00",
+   "label": "Asr (14:37)",
+   "auto": true,
+   "created": "2026-11-30T13:54:58.684323+05:00",
+   "media": false
   }
  },
  "last_site": "https://www.intlgymnast.com/",
