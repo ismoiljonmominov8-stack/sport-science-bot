@@ -278,21 +278,6 @@
  ],
  "offset": 703888960,
  "drafts": {
-  "2026-11-27_maghrib": {
-   "status": "published",
-   "link": "https://thegymter.net/2026/11/26/2026-voronin-cup-results/",
-   "site": "https://www.thegymter.net/feed/",
-   "title": "2026 Voronin Cup Results",
-   "preview_ids": [
-    1341
-   ],
-   "button_id": 1342,
-   "publish_at": "2026-11-27T16:56:00+05:00",
-   "label": "Shom (16:56)",
-   "auto": true,
-   "created": "2026-11-27T16:14:30.688975+05:00",
-   "media": true
-  },
   "2026-11-27_isha": {
    "status": "published",
    "link": "https://doi.org/10.3389/fendo.2025.1598344",
