@@ -272,7 +272,8 @@
   "https://doi.org/10.1186/s13102-025-01291-3",
   "https://gymnasticscoaching.com/2026/11/29/good-form-on-kasamatsu/",
   "https://doi.org/10.3389/fphys.2025.1645514",
-  "https://gymnasticscoaching.com/2026/11/29/amy-chow-svetlana-khorkina/"
+  "https://gymnasticscoaching.com/2026/11/29/amy-chow-svetlana-khorkina/",
+  "https://www.intlgymnast.com/main/czechias-alice-vlkova-and-u-s-s-nicolas-kuebler-unite-to-win-vera-caslavska-grand-prix/"
  ],
  "offset": 703888960,
  "drafts": {
@@ -493,7 +494,7 @@
    "media": true
   },
   "2026-11-30_dhuhr": {
-   "status": "pending",
+   "status": "published",
    "link": "https://www.intlgymnast.com/main/czechias-alice-vlkova-and-u-s-s-nicolas-kuebler-unite-to-win-vera-caslavska-grand-prix/",
    "site": "https://www.intlgymnast.com/",
    "title": "Czechia’s Alice Vlkova and U.S.’s Nicolas Kuebler unite to win Vera Caslavska Grand Prix",
@@ -511,7 +512,7 @@
    "media": true
   }
  },
- "last_site": "https://www.gymnasticscoaching.com/feed/",
+ "last_site": "https://www.intlgymnast.com/",
  "prayer_times": {
   "2026-11-29": {
    "Fajr": "05:49",
