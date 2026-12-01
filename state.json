@@ -281,21 +281,6 @@
  ],
  "offset": 703888960,
  "drafts": {
-  "2026-11-28_dhuhr": {
-   "status": "published",
-   "link": "https://doi.org/10.3390/bioengineering13111343",
-   "site": "europepmc",
-   "title": "Agreement of Wearable Inertial Sensors with Optoelectronic Motion Capture for Felge-to-Support Temporal Segmentation",
-   "preview_ids": [
-    1350
-   ],
-   "button_id": 1351,
-   "publish_at": "2026-11-28T12:11:00+05:00",
-   "label": "Peshin (12:11)",
-   "auto": true,
-   "created": "2026-11-28T11:25:03.851528+05:00",
-   "media": false
-  },
   "2026-11-28_asr": {
    "status": "published",
    "link": "https://thegymter.net/2026/11/26/2026-voronin-cup-mens-results/",
