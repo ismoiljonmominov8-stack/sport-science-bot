@@ -521,6 +521,21 @@
    "auto": true,
    "created": "2026-12-01T15:58:24.281739+05:00",
    "media": true
+  },
+  "2026-12-01_isha": {
+   "status": "pending",
+   "link": "https://doi.org/10.5114/jhk/196318",
+   "site": "europepmc",
+   "title": "The Impact of Lower Back Pain on Hip Extension and Lumbosacral Lateral Flexion in Junior Gymnasts during Back-Bending",
+   "preview_ids": [
+    1424
+   ],
+   "button_id": 1425,
+   "publish_at": "2026-12-01T18:27:00+05:00",
+   "label": "Xufton (18:27)",
+   "auto": true,
+   "created": "2026-12-01T17:30:55.870002+05:00",
+   "media": false
   }
  },
  "last_site": "https://www.gymnasticscoaching.com/feed/",
