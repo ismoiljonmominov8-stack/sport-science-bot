@@ -517,6 +517,23 @@
    "auto": true,
    "created": "2026-12-01T11:13:23.162405+05:00",
    "media": true
+  },
+  "2026-12-01_asr": {
+   "status": "pending",
+   "link": "https://doi.org/10.3389/fpsyg.2025.1596942",
+   "site": "europepmc",
+   "title": "Investigating the key influencing factors of pre-jump height in juvenile trampoline gymnasts using grey relational analysis",
+   "preview_ids": [
+    1414,
+    1415,
+    1416
+   ],
+   "button_id": 1417,
+   "publish_at": "2026-12-01T14:37:00+05:00",
+   "label": "Asr (14:37)",
+   "auto": true,
+   "created": "2026-12-01T13:44:15.135684+05:00",
+   "media": true
   }
  },
  "last_site": "https://www.gymnasticscoaching.com/feed/",
