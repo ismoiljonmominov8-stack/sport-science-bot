@@ -286,21 +286,6 @@
  ],
  "offset": 703888960,
  "drafts": {
-  "2026-11-29_dhuhr": {
-   "status": "published",
-   "link": "https://thegymter.net/2026/11/28/2026-austrian-future-cup-results/",
-   "site": "https://www.thegymter.net/feed/",
-   "title": "2026 Austrian Future Cup Results",
-   "preview_ids": [
-    1369
-   ],
-   "button_id": 1370,
-   "publish_at": "2026-11-29T12:11:00+05:00",
-   "label": "Peshin (12:11)",
-   "auto": true,
-   "created": "2026-11-29T11:14:08.697950+05:00",
-   "media": true
-  },
   "2026-11-29_asr": {
    "status": "published",
    "link": "https://doi.org/10.1186/s13102-025-01291-3",
