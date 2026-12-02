@@ -284,7 +284,8 @@
   "https://doi.org/10.5114/jhk/196318",
   "https://www.insidegymnastics.com/news-features/gymnastics-mindset-academy-the-missing-skill-behind-her-biggest-gymnastics-goals/",
   "https://www.intlgymnast.com/interviews/myanmars-history-making-amber-breckenridge-pan-ei-phyu-i-have-big-dreams-and-aspirations-of-reaching-the-highest-level/",
-  "https://www.insidegymnastics.com/news-features/cover-story-spotlight-katelyn-ohashi-is-bold-fierce-authentically-myself/"
+  "https://www.insidegymnastics.com/news-features/cover-story-spotlight-katelyn-ohashi-is-bold-fierce-authentically-myself/",
+  "https://www.intlgymnast.com/news/czechias-alice-vlkova-and-u-s-s-nicolas-kuebler-unite-to-win-vera-caslavska-grand-prix/"
  ],
  "offset": 703888960,
  "drafts": {
@@ -518,7 +519,7 @@
    "media": true
   },
   "2026-12-02_maghrib": {
-   "status": "pending",
+   "status": "published",
    "link": "https://www.intlgymnast.com/news/czechias-alice-vlkova-and-u-s-s-nicolas-kuebler-unite-to-win-vera-caslavska-grand-prix/",
    "site": "https://www.intlgymnast.com/",
    "title": "Czechia’s Alice Vlkova and U.S.’s Nicolas Kuebler unite to win Vera Caslavska Grand Prix",
@@ -536,7 +537,7 @@
    "media": true
   }
  },
- "last_site": "https://www.insidegymnastics.com/feed/",
+ "last_site": "https://www.intlgymnast.com/",
  "prayer_times": {
   "2026-12-01": {
    "Fajr": "05:51",
