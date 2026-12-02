@@ -531,6 +531,24 @@
    "auto": true,
    "created": "2026-12-02T13:43:11.125153+05:00",
    "media": true
+  },
+  "2026-12-02_maghrib": {
+   "status": "pending",
+   "link": "https://www.intlgymnast.com/news/czechias-alice-vlkova-and-u-s-s-nicolas-kuebler-unite-to-win-vera-caslavska-grand-prix/",
+   "site": "https://www.intlgymnast.com/",
+   "title": "Czechia’s Alice Vlkova and U.S.’s Nicolas Kuebler unite to win Vera Caslavska Grand Prix",
+   "preview_ids": [
+    1446,
+    1447,
+    1448,
+    1449
+   ],
+   "button_id": 1450,
+   "publish_at": "2026-12-02T16:54:00+05:00",
+   "label": "Shom (16:54)",
+   "auto": true,
+   "created": "2026-12-02T16:00:58.756183+05:00",
+   "media": true
   }
  },
  "last_site": "https://www.insidegymnastics.com/feed/",
