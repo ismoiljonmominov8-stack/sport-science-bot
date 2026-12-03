@@ -288,7 +288,8 @@
   "https://www.intlgymnast.com/news/czechias-alice-vlkova-and-u-s-s-nicolas-kuebler-unite-to-win-vera-caslavska-grand-prix/",
   "https://gymnasticscoaching.com/2026/12/02/parents-when-their-gymnast-moves-up-%f0%9f%98%80/",
   "https://www.mdpi.com/2075-4663/14/12/558",
-  "https://gymnasticscoaching.com/2026/12/02/istanbul-2027-european-games/"
+  "https://gymnasticscoaching.com/2026/12/02/istanbul-2027-european-games/",
+  "https://thegymter.net/2026/11/30/2026-south-american-junior-championships-results/"
  ],
  "offset": 703888960,
  "drafts": {
@@ -521,7 +522,7 @@
    "media": true
   },
   "2026-12-03_asr": {
-   "status": "pending",
+   "status": "published",
    "link": "https://thegymter.net/2026/11/30/2026-south-american-junior-championships-results/",
    "site": "https://www.thegymter.net/feed/",
    "title": "2026 South American Junior Championships Results",
@@ -536,7 +537,7 @@
    "media": true
   }
  },
- "last_site": "https://www.gymnasticscoaching.com/feed/",
+ "last_site": "https://www.thegymter.net/feed/",
  "prayer_times": {
   "2026-12-02": {
    "Fajr": "05:52",
