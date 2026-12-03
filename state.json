@@ -519,6 +519,24 @@
    "auto": true,
    "created": "2026-12-03T17:37:54.137731+05:00",
    "media": true
+  },
+  "2026-12-04_fajr": {
+   "status": "pending",
+   "link": "https://www.intlgymnast.com/news/japanese-gymnastics-legend-mitsuo-tsukahara-dies-at-78/",
+   "site": "https://www.intlgymnast.com/",
+   "title": "Japanese gymnastics legend Mitsuo Tsukahara dies at 78",
+   "preview_ids": [
+    1477,
+    1478,
+    1479,
+    1480
+   ],
+   "button_id": 1481,
+   "publish_at": "2026-12-04T05:53:00+05:00",
+   "label": "Bomdod (05:53)",
+   "auto": true,
+   "created": "2026-12-04T04:54:48.143763+05:00",
+   "media": true
   }
  },
  "last_site": "https://www.thegymter.net/feed/",
