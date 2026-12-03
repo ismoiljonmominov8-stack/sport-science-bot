@@ -287,7 +287,8 @@
   "https://www.insidegymnastics.com/news-features/cover-story-spotlight-katelyn-ohashi-is-bold-fierce-authentically-myself/",
   "https://www.intlgymnast.com/news/czechias-alice-vlkova-and-u-s-s-nicolas-kuebler-unite-to-win-vera-caslavska-grand-prix/",
   "https://gymnasticscoaching.com/2026/12/02/parents-when-their-gymnast-moves-up-%f0%9f%98%80/",
-  "https://www.mdpi.com/2075-4663/14/12/558"
+  "https://www.mdpi.com/2075-4663/14/12/558",
+  "https://gymnasticscoaching.com/2026/12/02/istanbul-2027-european-games/"
  ],
  "offset": 703888960,
  "drafts": {
@@ -519,7 +520,7 @@
    "media": true
   },
   "2026-12-03_dhuhr": {
-   "status": "pending",
+   "status": "published",
    "link": "https://gymnasticscoaching.com/2026/12/02/istanbul-2027-european-games/",
    "site": "https://www.gymnasticscoaching.com/feed/",
    "title": "Istanbul 2027 European Games",
@@ -535,7 +536,7 @@
    "media": true
   }
  },
- "last_site": "https://www.mdpi.com/rss/journal/sports",
+ "last_site": "https://www.gymnasticscoaching.com/feed/",
  "prayer_times": {
   "2026-12-02": {
    "Fajr": "05:52",
