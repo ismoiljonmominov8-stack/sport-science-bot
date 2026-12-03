@@ -535,6 +535,21 @@
    "auto": true,
    "created": "2026-12-03T13:40:52.170207+05:00",
    "media": true
+  },
+  "2026-12-03_maghrib": {
+   "status": "pending",
+   "link": "https://gymnasticscoaching.com/2026/12/03/coaching-advice-from-tony-retrosi/",
+   "site": "https://www.gymnasticscoaching.com/feed/",
+   "title": "Coaching Advice from Tony Retrosi",
+   "preview_ids": [
+    1471
+   ],
+   "button_id": 1472,
+   "publish_at": "2026-12-03T16:54:00+05:00",
+   "label": "Shom (16:54)",
+   "auto": true,
+   "created": "2026-12-03T15:59:02.037108+05:00",
+   "media": false
   }
  },
  "last_site": "https://www.thegymter.net/feed/",
