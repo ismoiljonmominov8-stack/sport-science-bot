@@ -295,7 +295,8 @@
   "https://www.intlgymnast.com/news/japanese-gymnastics-legend-mitsuo-tsukahara-dies-at-78/",
   "https://gymnasticscoaching.com/2026/12/03/comparing-some-of-the-greatest-bars-workers/",
   "https://thegymter.net/2026/11/29/2026-olympic-hopes-cup-results/",
-  "https://gymnasticscoaching.com/2026/12/04/h-bar-slow-motion-liukin/"
+  "https://gymnasticscoaching.com/2026/12/04/h-bar-slow-motion-liukin/",
+  "https://thegymter.net/2026/11/29/2026-top-gym-tournament-results/"
  ],
  "offset": 703888960,
  "drafts": {
@@ -526,7 +527,7 @@
    "media": false
   },
   "2026-12-04_isha": {
-   "status": "pending",
+   "status": "published",
    "link": "https://thegymter.net/2026/11/29/2026-top-gym-tournament-results/",
    "site": "https://www.thegymter.net/feed/",
    "title": "2026 Top Gym Tournament Results",
@@ -541,7 +542,7 @@
    "media": true
   }
  },
- "last_site": "https://www.gymnasticscoaching.com/feed/",
+ "last_site": "https://www.thegymter.net/feed/",
  "prayer_times": {
   "2026-12-03": {
    "Fajr": "05:53",
