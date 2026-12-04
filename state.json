@@ -540,6 +540,21 @@
    "auto": true,
    "created": "2026-12-04T17:37:24.151382+05:00",
    "media": true
+  },
+  "2026-12-05_fajr": {
+   "status": "pending",
+   "link": "https://doi.org/10.7717/peerj.21930",
+   "site": "europepmc",
+   "title": "Relationships between 20-MTJ flight time and floor-based jump tests in competitive trampolinists: an exploratory study",
+   "preview_ids": [
+    1496
+   ],
+   "button_id": 1497,
+   "publish_at": "2026-12-05T05:54:00+05:00",
+   "label": "Bomdod (05:54)",
+   "auto": true,
+   "created": "2026-12-05T04:56:06.908541+05:00",
+   "media": false
   }
  },
  "last_site": "https://www.thegymter.net/feed/",
