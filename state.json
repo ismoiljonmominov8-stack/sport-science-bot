@@ -538,6 +538,21 @@
    "auto": true,
    "created": "2026-12-04T13:42:05.430120+05:00",
    "media": true
+  },
+  "2026-12-04_maghrib": {
+   "status": "pending",
+   "link": "https://gymnasticscoaching.com/2026/12/04/h-bar-slow-motion-liukin/",
+   "site": "https://www.gymnasticscoaching.com/feed/",
+   "title": "H Bar – slow motion Liukin",
+   "preview_ids": [
+    1488
+   ],
+   "button_id": 1489,
+   "publish_at": "2026-12-04T16:54:00+05:00",
+   "label": "Shom (16:54)",
+   "auto": true,
+   "created": "2026-12-04T16:03:48.944788+05:00",
+   "media": false
   }
  },
  "last_site": "https://www.thegymter.net/feed/",
