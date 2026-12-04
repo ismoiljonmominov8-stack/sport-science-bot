@@ -298,21 +298,6 @@
  ],
  "offset": 703888960,
  "drafts": {
-  "2026-12-01_maghrib": {
-   "status": "published",
-   "link": "https://gymnasticscoaching.com/2026/12/01/kim-zmeskal-shawn-johnson-henrietta-onodi/",
-   "site": "https://www.gymnasticscoaching.com/feed/",
-   "title": "Kim Zmeskal, Shawn Johnson & Henrietta Ónodi",
-   "preview_ids": [
-    1422
-   ],
-   "button_id": 1423,
-   "publish_at": "2026-12-01T16:55:00+05:00",
-   "label": "Shom (16:55)",
-   "auto": true,
-   "created": "2026-12-01T15:58:24.281739+05:00",
-   "media": true
-  },
   "2026-12-01_isha": {
    "status": "published",
    "link": "https://doi.org/10.5114/jhk/196318",
@@ -545,13 +530,13 @@
    "site": "https://www.gymnasticscoaching.com/feed/",
    "title": "H Bar – slow motion Liukin",
    "preview_ids": [
-    1488
+    1490
    ],
-   "button_id": 1489,
+   "button_id": 1491,
    "publish_at": "2026-12-04T16:54:00+05:00",
    "label": "Shom (16:54)",
    "auto": true,
-   "created": "2026-12-04T16:03:48.944788+05:00",
+   "created": "2026-12-04T16:11:24.026908+05:00",
    "media": false
   }
  },
