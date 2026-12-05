@@ -535,6 +535,21 @@
    "auto": true,
    "created": "2026-12-05T15:59:02.596083+05:00",
    "media": false
+  },
+  "2026-12-05_isha": {
+   "status": "pending",
+   "link": "https://thegymter.net/2026/11/29/2026-mediterranean-championships-mens-results/",
+   "site": "https://www.thegymter.net/feed/",
+   "title": "2026 Mediterranean Championships Men’s Results",
+   "preview_ids": [
+    1514
+   ],
+   "button_id": 1515,
+   "publish_at": "2026-12-05T18:27:00+05:00",
+   "label": "Xufton (18:27)",
+   "auto": true,
+   "created": "2026-12-05T17:29:40.095015+05:00",
+   "media": true
   }
  },
  "last_site": "https://www.gymnasticscoaching.com/feed/",
