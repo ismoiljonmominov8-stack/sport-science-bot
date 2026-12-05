@@ -297,7 +297,8 @@
   "https://thegymter.net/2026/11/29/2026-olympic-hopes-cup-results/",
   "https://gymnasticscoaching.com/2026/12/04/h-bar-slow-motion-liukin/",
   "https://thegymter.net/2026/11/29/2026-top-gym-tournament-results/",
-  "https://doi.org/10.7717/peerj.21930"
+  "https://doi.org/10.7717/peerj.21930",
+  "https://gymnasticscoaching.com/2026/12/03/rest-in-peace-mitsuo-tsukahara/"
  ],
  "offset": 703888960,
  "drafts": {
@@ -522,7 +523,7 @@
    "media": false
   },
   "2026-12-05_dhuhr": {
-   "status": "pending",
+   "status": "published",
    "link": "https://gymnasticscoaching.com/2026/12/03/rest-in-peace-mitsuo-tsukahara/",
    "site": "https://www.gymnasticscoaching.com/feed/",
    "title": "Rest in Peace Mitsuo Tsukahara",
@@ -539,7 +540,7 @@
    "media": true
   }
  },
- "last_site": "europepmc",
+ "last_site": "https://www.gymnasticscoaching.com/feed/",
  "prayer_times": {
   "2026-12-04": {
    "Fajr": "05:53",
