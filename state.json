@@ -302,7 +302,8 @@
   "https://thegymter.net/2026/11/29/2026-mediterranean-championships-results/",
   "https://gymnasticscoaching.com/2026/12/05/shilese-stalder-nabieva/",
   "https://thegymter.net/2026/11/29/2026-mediterranean-championships-mens-results/",
-  "https://gymnasticscoaching.com/2026/12/04/coach-lilia-ortiz-lopez-interview/"
+  "https://gymnasticscoaching.com/2026/12/04/coach-lilia-ortiz-lopez-interview/",
+  "https://thegymter.net/2026/11/29/2026-sokol-grand-prix-results/"
  ],
  "offset": 703888960,
  "drafts": {
@@ -522,7 +523,7 @@
    "media": false
   },
   "2026-12-06_dhuhr": {
-   "status": "pending",
+   "status": "published",
    "link": "https://thegymter.net/2026/11/29/2026-sokol-grand-prix-results/",
    "site": "https://www.thegymter.net/feed/",
    "title": "2026 Sokol Grand Prix Results",
@@ -538,7 +539,7 @@
    "media": true
   }
  },
- "last_site": "https://www.gymnasticscoaching.com/feed/",
+ "last_site": "https://www.thegymter.net/feed/",
  "prayer_times": {
   "2026-12-05": {
    "Fajr": "05:54",
