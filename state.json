@@ -536,6 +536,22 @@
    "auto": true,
    "created": "2026-12-06T05:11:57.187994+05:00",
    "media": false
+  },
+  "2026-12-06_dhuhr": {
+   "status": "pending",
+   "link": "https://thegymter.net/2026/11/29/2026-sokol-grand-prix-results/",
+   "site": "https://www.thegymter.net/feed/",
+   "title": "2026 Sokol Grand Prix Results",
+   "preview_ids": [
+    1520,
+    1521
+   ],
+   "button_id": 1522,
+   "publish_at": "2026-12-06T12:14:00+05:00",
+   "label": "Peshin (12:14)",
+   "auto": true,
+   "created": "2026-12-06T11:17:24.235371+05:00",
+   "media": true
   }
  },
  "last_site": "https://www.gymnasticscoaching.com/feed/",
