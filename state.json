@@ -527,14 +527,14 @@
    "site": "https://www.thegymter.net/feed/",
    "title": "2026 Sokol Grand Prix Results",
    "preview_ids": [
-    1520,
-    1521
+    1523,
+    1524
    ],
-   "button_id": 1522,
+   "button_id": 1525,
    "publish_at": "2026-12-06T12:14:00+05:00",
    "label": "Peshin (12:14)",
    "auto": true,
-   "created": "2026-12-06T11:17:24.235371+05:00",
+   "created": "2026-12-06T11:29:55.771680+05:00",
    "media": true
   }
  },
