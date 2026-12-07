@@ -310,7 +310,8 @@
   "https://gymnasticscoaching.com/2026/12/05/10-highest-all-around-scores-2026/",
   "https://doi.org/10.1038/s41598-025-05895-0",
   "https://gymnasticscoaching.com/2026/12/05/oklahoma-pre-season-intrasquad/",
-  "https://doi.org/10.1002/ejsc.70002"
+  "https://doi.org/10.1002/ejsc.70002",
+  "https://gymnasticscoaching.com/2026/12/07/ma-yanhong-bars-olympic-champion/"
  ],
  "offset": 703888960,
  "drafts": {
@@ -529,7 +530,7 @@
    "media": false
   },
   "2026-12-07_isha": {
-   "status": "pending",
+   "status": "published",
    "link": "https://gymnasticscoaching.com/2026/12/07/ma-yanhong-bars-olympic-champion/",
    "site": "https://www.gymnasticscoaching.com/feed/",
    "title": "MA YANHONG – Bars OLYMPIC CHAMPION",
@@ -544,7 +545,7 @@
    "media": true
   }
  },
- "last_site": "europepmc",
+ "last_site": "https://www.gymnasticscoaching.com/feed/",
  "prayer_times": {
   "2026-12-06": {
    "Fajr": "05:55",
