@@ -306,7 +306,8 @@
   "https://thegymter.net/2026/11/29/2026-sokol-grand-prix-results/",
   "https://doi.org/10.1177/23259671251393527",
   "https://gymnasticscoaching.com/2026/12/06/acro-lourenco-franca-interview/",
-  "https://doi.org/10.1186/s13102-025-01229-9"
+  "https://doi.org/10.1186/s13102-025-01229-9",
+  "https://gymnasticscoaching.com/2026/12/05/10-highest-all-around-scores-2026/"
  ],
  "offset": 703888960,
  "drafts": {
@@ -524,7 +525,7 @@
    "media": false
   },
   "2026-12-07_fajr": {
-   "status": "pending",
+   "status": "published",
    "link": "https://gymnasticscoaching.com/2026/12/05/10-highest-all-around-scores-2026/",
    "site": "https://www.gymnasticscoaching.com/feed/",
    "title": "10 highest all-around scores 2026",
@@ -539,7 +540,7 @@
    "media": true
   }
  },
- "last_site": "europepmc",
+ "last_site": "https://www.gymnasticscoaching.com/feed/",
  "prayer_times": {
   "2026-12-06": {
    "Fajr": "05:55",
