@@ -307,7 +307,8 @@
   "https://doi.org/10.1177/23259671251393527",
   "https://gymnasticscoaching.com/2026/12/06/acro-lourenco-franca-interview/",
   "https://doi.org/10.1186/s13102-025-01229-9",
-  "https://gymnasticscoaching.com/2026/12/05/10-highest-all-around-scores-2026/"
+  "https://gymnasticscoaching.com/2026/12/05/10-highest-all-around-scores-2026/",
+  "https://doi.org/10.1038/s41598-025-05895-0"
  ],
  "offset": 703888960,
  "drafts": {
@@ -525,7 +526,7 @@
    "media": true
   },
   "2026-12-07_dhuhr": {
-   "status": "pending",
+   "status": "published",
    "link": "https://doi.org/10.1038/s41598-025-05895-0",
    "site": "europepmc",
    "title": "Hyperlaxity and low bone mass predispose young female gymnasts to develop scoliosis suspected status",
@@ -541,7 +542,7 @@
    "media": true
   }
  },
- "last_site": "https://www.gymnasticscoaching.com/feed/",
+ "last_site": "europepmc",
  "prayer_times": {
   "2026-12-06": {
    "Fajr": "05:55",
