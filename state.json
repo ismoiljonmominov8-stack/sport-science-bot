@@ -540,6 +540,21 @@
    "auto": true,
    "created": "2026-12-07T11:25:09.600402+05:00",
    "media": true
+  },
+  "2026-12-07_asr": {
+   "status": "pending",
+   "link": "https://gymnasticscoaching.com/2026/12/05/oklahoma-pre-season-intrasquad/",
+   "site": "https://www.gymnasticscoaching.com/feed/",
+   "title": "Oklahoma pre-season Intrasquad",
+   "preview_ids": [
+    1544
+   ],
+   "button_id": 1545,
+   "publish_at": "2026-12-07T14:36:00+05:00",
+   "label": "Asr (14:36)",
+   "auto": true,
+   "created": "2026-12-07T13:44:28.116187+05:00",
+   "media": false
   }
  },
  "last_site": "europepmc",
