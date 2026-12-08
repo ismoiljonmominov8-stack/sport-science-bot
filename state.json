@@ -319,21 +319,6 @@
  ],
  "offset": 703888960,
  "drafts": {
-  "2026-12-05_isha": {
-   "status": "published",
-   "link": "https://thegymter.net/2026/11/29/2026-mediterranean-championships-mens-results/",
-   "site": "https://www.thegymter.net/feed/",
-   "title": "2026 Mediterranean Championships Men’s Results",
-   "preview_ids": [
-    1514
-   ],
-   "button_id": 1515,
-   "publish_at": "2026-12-05T18:27:00+05:00",
-   "label": "Xufton (18:27)",
-   "auto": true,
-   "created": "2026-12-05T17:29:40.095015+05:00",
-   "media": true
-  },
   "2026-12-06_fajr": {
    "status": "published",
    "link": "https://gymnasticscoaching.com/2026/12/04/coach-lilia-ortiz-lopez-interview/",
@@ -551,6 +536,23 @@
    "label": "Shom (16:54)",
    "auto": true,
    "created": "2026-12-08T15:59:29.562506+05:00",
+   "media": true
+  },
+  "2026-12-08_isha": {
+   "status": "pending",
+   "link": "https://doi.org/10.3389/fspor.2026.1806745",
+   "site": "europepmc",
+   "title": "Perception of quality of an international recreational gymnastics event: the case of the GIMNASTRADA 2019",
+   "preview_ids": [
+    1573,
+    1574,
+    1575
+   ],
+   "button_id": 1576,
+   "publish_at": "2026-12-08T18:27:00+05:00",
+   "label": "Xufton (18:27)",
+   "auto": true,
+   "created": "2026-12-08T17:42:41.748722+05:00",
    "media": true
   }
  },
