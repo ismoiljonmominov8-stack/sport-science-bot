@@ -313,7 +313,8 @@
   "https://doi.org/10.1002/ejsc.70002",
   "https://gymnasticscoaching.com/2026/12/07/ma-yanhong-bars-olympic-champion/",
   "https://www.intlgymnast.com/interviews/worlds-medalist-maiana-prat-of-france-the-floor-final-was-pure-enjoyment/",
-  "https://thegymter.net/2026/11/29/2026-italian-gold-championships-results/"
+  "https://thegymter.net/2026/11/29/2026-italian-gold-championships-results/",
+  "https://doi.org/10.1371/journal.pone.0355670"
  ],
  "offset": 703888960,
  "drafts": {
@@ -533,7 +534,7 @@
    "media": true
   },
   "2026-12-08_asr": {
-   "status": "pending",
+   "status": "published",
    "link": "https://doi.org/10.1371/journal.pone.0355670",
    "site": "europepmc",
    "title": "Quadrant classification and development path of gymnastics-related research topics in Chinese high-quality journals: Based on SCI, PKU Core and CSSCI source journals",
@@ -551,7 +552,7 @@
    "media": true
   }
  },
- "last_site": "https://www.thegymter.net/feed/",
+ "last_site": "europepmc",
  "prayer_times": {
   "2026-12-07": {
    "Fajr": "05:56",
