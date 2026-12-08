@@ -547,6 +547,21 @@
    "auto": true,
    "created": "2026-12-08T04:57:30.988973+05:00",
    "media": true
+  },
+  "2026-12-08_dhuhr": {
+   "status": "pending",
+   "link": "https://thegymter.net/2026/11/29/2026-italian-gold-championships-results/",
+   "site": "https://www.thegymter.net/feed/",
+   "title": "2026 Italian Gold Championships Results",
+   "preview_ids": [
+    1561
+   ],
+   "button_id": 1562,
+   "publish_at": "2026-12-08T12:15:00+05:00",
+   "label": "Peshin (12:15)",
+   "auto": true,
+   "created": "2026-12-08T11:17:43.998929+05:00",
+   "media": true
   }
  },
  "last_site": "https://www.intlgymnast.com/",
