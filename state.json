@@ -320,22 +320,6 @@
  ],
  "offset": 703888960,
  "drafts": {
-  "2026-12-06_dhuhr": {
-   "status": "published",
-   "link": "https://thegymter.net/2026/11/29/2026-sokol-grand-prix-results/",
-   "site": "https://www.thegymter.net/feed/",
-   "title": "2026 Sokol Grand Prix Results",
-   "preview_ids": [
-    1523,
-    1524
-   ],
-   "button_id": 1525,
-   "publish_at": "2026-12-06T12:14:00+05:00",
-   "label": "Peshin (12:14)",
-   "auto": true,
-   "created": "2026-12-06T11:29:55.771680+05:00",
-   "media": true
-  },
   "2026-12-06_asr": {
    "status": "published",
    "link": "https://doi.org/10.1177/23259671251393527",
