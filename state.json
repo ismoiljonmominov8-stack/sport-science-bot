@@ -546,6 +546,21 @@
    "auto": true,
    "created": "2026-12-09T15:59:14.990451+05:00",
    "media": true
+  },
+  "2026-12-09_isha": {
+   "status": "pending",
+   "link": "https://doi.org/10.3390/healthcare13131536",
+   "site": "europepmc",
+   "title": "Analysis of Internal Training Load and Sports Injuries Incidence in Gymnasts of Different Exposure Levels",
+   "preview_ids": [
+    1588
+   ],
+   "button_id": 1589,
+   "publish_at": "2026-12-09T18:27:00+05:00",
+   "label": "Xufton (18:27)",
+   "auto": true,
+   "created": "2026-12-09T17:31:58.140578+05:00",
+   "media": true
   }
  },
  "last_site": "https://www.gymnasticscoaching.com/feed/",
