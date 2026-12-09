@@ -544,6 +544,21 @@
    "auto": true,
    "created": "2026-12-09T11:30:26.046151+05:00",
    "media": true
+  },
+  "2026-12-09_asr": {
+   "status": "pending",
+   "link": "https://doi.org/10.1002/ejsc.12332",
+   "site": "europepmc",
+   "title": "Flying High: Isometric Strength Training Increases Time of Flight in Junior Elite Trampoline Gymnasts",
+   "preview_ids": [
+    1582
+   ],
+   "button_id": 1583,
+   "publish_at": "2026-12-09T14:36:00+05:00",
+   "label": "Asr (14:36)",
+   "auto": true,
+   "created": "2026-12-09T13:44:42.799610+05:00",
+   "media": false
   }
  },
  "last_site": "https://www.gymnasticscoaching.com/feed/",
