@@ -319,7 +319,8 @@
   "https://doi.org/10.3389/fspor.2026.1806745",
   "https://gymnasticscoaching.com/2026/12/08/west-fowler-to-illinois/",
   "https://doi.org/10.1002/ejsc.12332",
-  "https://gymnasticscoaching.com/2026/12/09/beam-mukhina-mostepanova-grozdova/"
+  "https://gymnasticscoaching.com/2026/12/09/beam-mukhina-mostepanova-grozdova/",
+  "https://doi.org/10.3390/healthcare13131536"
  ],
  "offset": 703888960,
  "drafts": {
@@ -533,7 +534,7 @@
    "media": true
   },
   "2026-12-09_isha": {
-   "status": "pending",
+   "status": "published",
    "link": "https://doi.org/10.3390/healthcare13131536",
    "site": "europepmc",
    "title": "Analysis of Internal Training Load and Sports Injuries Incidence in Gymnasts of Different Exposure Levels",
@@ -548,7 +549,7 @@
    "media": true
   }
  },
- "last_site": "https://www.gymnasticscoaching.com/feed/",
+ "last_site": "europepmc",
  "prayer_times": {
   "2026-12-08": {
    "Fajr": "05:57",
