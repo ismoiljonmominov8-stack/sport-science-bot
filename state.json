@@ -316,7 +316,8 @@
   "https://thegymter.net/2026/11/29/2026-italian-gold-championships-results/",
   "https://doi.org/10.1371/journal.pone.0355670",
   "https://gymnasticscoaching.com/2026/12/08/that-kid-who-uses-too-much-chalk-%f0%9f%98%80/",
-  "https://doi.org/10.3389/fspor.2026.1806745"
+  "https://doi.org/10.3389/fspor.2026.1806745",
+  "https://gymnasticscoaching.com/2026/12/08/west-fowler-to-illinois/"
  ],
  "offset": 703888960,
  "drafts": {
@@ -530,7 +531,7 @@
    "created": "2026-12-09T04:57:17.853097+05:00"
   },
   "2026-12-09_dhuhr": {
-   "status": "pending",
+   "status": "published",
    "link": "https://gymnasticscoaching.com/2026/12/08/west-fowler-to-illinois/",
    "site": "https://www.gymnasticscoaching.com/feed/",
    "title": "West Fowler to Illinois",
@@ -545,7 +546,7 @@
    "media": true
   }
  },
- "last_site": "europepmc",
+ "last_site": "https://www.gymnasticscoaching.com/feed/",
  "prayer_times": {
   "2026-12-08": {
    "Fajr": "05:57",
