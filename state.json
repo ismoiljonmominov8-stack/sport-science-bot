@@ -550,6 +550,21 @@
    "auto": true,
    "created": "2026-12-10T04:59:31.097287+05:00",
    "media": true
+  },
+  "2026-12-10_dhuhr": {
+   "status": "pending",
+   "link": "https://doi.org/10.20408/jti.2025.0121",
+   "site": "europepmc",
+   "title": "Complete avulsion of the proximal hamstring tendon in a young gymnast: a case report",
+   "preview_ids": [
+    1596
+   ],
+   "button_id": 1597,
+   "publish_at": "2026-12-10T12:16:00+05:00",
+   "label": "Peshin (12:16)",
+   "auto": true,
+   "created": "2026-12-10T11:18:00.220055+05:00",
+   "media": false
   }
  },
  "last_site": "https://www.insidegymnastics.com/feed/",
