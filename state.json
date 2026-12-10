@@ -324,7 +324,8 @@
   "https://www.insidegymnastics.com/news-features/inside-gymnastics-ncaa-preseason-poll/",
   "https://doi.org/10.20408/jti.2025.0121",
   "https://gymnasticscoaching.com/2026/12/09/gymnastics-training-dec-2026/",
-  "https://doi.org/10.1007/s12178-026-10067-2"
+  "https://doi.org/10.1007/s12178-026-10067-2",
+  "https://gymnasticscoaching.com/2026/12/10/highest-vault-scores-2026/"
  ],
  "offset": 703888960,
  "drafts": {
@@ -539,7 +540,7 @@
    "media": false
   },
   "2026-12-10_isha": {
-   "status": "pending",
+   "status": "published",
    "link": "https://gymnasticscoaching.com/2026/12/10/highest-vault-scores-2026/",
    "site": "https://www.gymnasticscoaching.com/feed/",
    "title": "Highest Vault scores 2026",
@@ -554,7 +555,7 @@
    "media": true
   }
  },
- "last_site": "europepmc",
+ "last_site": "https://www.gymnasticscoaching.com/feed/",
  "prayer_times": {
   "2026-12-09": {
    "Fajr": "05:57",
