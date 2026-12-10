@@ -550,6 +550,21 @@
    "auto": true,
    "created": "2026-12-10T11:32:00.453689+05:00",
    "media": false
+  },
+  "2026-12-10_asr": {
+   "status": "pending",
+   "link": "https://gymnasticscoaching.com/2026/12/09/gymnastics-training-dec-2026/",
+   "site": "https://www.gymnasticscoaching.com/feed/",
+   "title": "gymnastics training Dec. 2026",
+   "preview_ids": [
+    1600
+   ],
+   "button_id": 1601,
+   "publish_at": "2026-12-10T14:36:00+05:00",
+   "label": "Asr (14:36)",
+   "auto": true,
+   "created": "2026-12-10T13:43:04.053541+05:00",
+   "media": true
   }
  },
  "last_site": "europepmc",
