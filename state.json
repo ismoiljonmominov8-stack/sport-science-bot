@@ -552,6 +552,24 @@
    "auto": true,
    "created": "2026-12-11T13:44:36.227266+05:00",
    "media": true
+  },
+  "2026-12-11_maghrib": {
+   "status": "pending",
+   "link": "https://doi.org/10.1038/s41598-025-06839-4",
+   "site": "europepmc",
+   "title": "Construction of intelligent gymnastics teaching model based on neural network and artificial intelligence",
+   "preview_ids": [
+    1624,
+    1625,
+    1626,
+    1627
+   ],
+   "button_id": 1628,
+   "publish_at": "2026-12-11T16:54:00+05:00",
+   "label": "Shom (16:54)",
+   "auto": true,
+   "created": "2026-12-11T15:58:16.266827+05:00",
+   "media": true
   }
  },
  "last_site": "https://www.gymnasticscoaching.com/feed/",
