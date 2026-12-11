@@ -325,7 +325,8 @@
   "https://doi.org/10.20408/jti.2025.0121",
   "https://gymnasticscoaching.com/2026/12/09/gymnastics-training-dec-2026/",
   "https://doi.org/10.1007/s12178-026-10067-2",
-  "https://gymnasticscoaching.com/2026/12/10/highest-vault-scores-2026/"
+  "https://gymnasticscoaching.com/2026/12/10/highest-vault-scores-2026/",
+  "https://doi.org/10.3389/fspor.2026.1995419"
  ],
  "offset": 703888960,
  "drafts": {
@@ -537,7 +538,7 @@
    "media": true
   },
   "2026-12-11_fajr": {
-   "status": "pending",
+   "status": "published",
    "link": "https://doi.org/10.3389/fspor.2026.1995419",
    "site": "europepmc",
    "title": "Motivational factor scores and competence-development preferences among elite rhythmic gymnasts, artistic gymnasts, and handball players",
@@ -554,7 +555,7 @@
    "media": true
   }
  },
- "last_site": "https://www.gymnasticscoaching.com/feed/",
+ "last_site": "europepmc",
  "prayer_times": {
   "2026-12-10": {
    "Fajr": "05:58",
