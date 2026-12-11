@@ -329,7 +329,8 @@
   "https://doi.org/10.3389/fspor.2026.1995419",
   "https://www.insidegymnastics.com/news-features/cover-spotlight-empowerment-through-athletics-skye-blakely/",
   "https://gymnasticscoaching.com/2026/12/10/world-acrobatics-society-hall-of-fame-2026/",
-  "https://doi.org/10.1038/s41598-025-06839-4"
+  "https://doi.org/10.1038/s41598-025-06839-4",
+  "https://thegymter.net/2026/12/09/the-2026-national-champions/"
  ],
  "offset": 703888960,
  "drafts": {
@@ -540,7 +541,7 @@
    "media": true
   },
   "2026-12-11_isha": {
-   "status": "pending",
+   "status": "published",
    "link": "https://thegymter.net/2026/12/09/the-2026-national-champions/",
    "site": "https://www.thegymter.net/feed/",
    "title": "The 2026 National Champions",
@@ -555,7 +556,7 @@
    "media": true
   }
  },
- "last_site": "europepmc",
+ "last_site": "https://www.thegymter.net/feed/",
  "prayer_times": {
   "2026-12-10": {
    "Fajr": "05:58",
