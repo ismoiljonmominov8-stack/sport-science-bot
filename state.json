@@ -328,7 +328,8 @@
   "https://gymnasticscoaching.com/2026/12/10/highest-vault-scores-2026/",
   "https://doi.org/10.3389/fspor.2026.1995419",
   "https://www.insidegymnastics.com/news-features/cover-spotlight-empowerment-through-athletics-skye-blakely/",
-  "https://gymnasticscoaching.com/2026/12/10/world-acrobatics-society-hall-of-fame-2026/"
+  "https://gymnasticscoaching.com/2026/12/10/world-acrobatics-society-hall-of-fame-2026/",
+  "https://doi.org/10.1038/s41598-025-06839-4"
  ],
  "offset": 703888960,
  "drafts": {
@@ -538,7 +539,7 @@
    "media": true
   },
   "2026-12-11_maghrib": {
-   "status": "pending",
+   "status": "published",
    "link": "https://doi.org/10.1038/s41598-025-06839-4",
    "site": "europepmc",
    "title": "Construction of intelligent gymnastics teaching model based on neural network and artificial intelligence",
@@ -556,7 +557,7 @@
    "media": true
   }
  },
- "last_site": "https://www.gymnasticscoaching.com/feed/",
+ "last_site": "europepmc",
  "prayer_times": {
   "2026-12-10": {
    "Fajr": "05:58",
