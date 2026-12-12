@@ -335,21 +335,6 @@
  ],
  "offset": 703888960,
  "drafts": {
-  "2026-12-09_dhuhr": {
-   "status": "published",
-   "link": "https://gymnasticscoaching.com/2026/12/08/west-fowler-to-illinois/",
-   "site": "https://www.gymnasticscoaching.com/feed/",
-   "title": "West Fowler to Illinois",
-   "preview_ids": [
-    1580
-   ],
-   "button_id": 1581,
-   "publish_at": "2026-12-09T12:15:00+05:00",
-   "label": "Peshin (12:15)",
-   "auto": true,
-   "created": "2026-12-09T11:30:26.046151+05:00",
-   "media": true
-  },
   "2026-12-09_asr": {
    "status": "published",
    "link": "https://doi.org/10.1002/ejsc.12332",
@@ -569,21 +554,18 @@
   },
   "2026-12-12_dhuhr": {
    "status": "pending",
-   "link": "https://www.intlgymnast.com/interviews/winding-up-a-successful-2026-switzerlands-florian-langenegger-is-wound-up-for-2027/",
-   "site": "https://www.intlgymnast.com/",
-   "title": "Winding up a successful 2026, Switzerland’s Florian Langenegger is wound up for 2027",
+   "link": "https://doi.org/10.1007/s00426-026-02442-y",
+   "site": "europepmc",
+   "title": "Experience modulates how actions are represented: a comparison between gymnasts and non-gymnasts",
    "preview_ids": [
-    1642,
-    1643,
-    1644,
-    1645
+    1647
    ],
-   "button_id": 1646,
+   "button_id": 1648,
    "publish_at": "2026-12-12T12:17:00+05:00",
    "label": "Peshin (12:17)",
    "auto": true,
-   "created": "2026-12-12T11:19:04.190122+05:00",
-   "media": true
+   "created": "2026-12-12T11:32:57.269964+05:00",
+   "media": false
   }
  },
  "last_site": "https://www.gymnasticscoaching.com/feed/",
