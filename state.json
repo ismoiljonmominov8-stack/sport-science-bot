@@ -333,7 +333,8 @@
   "https://thegymter.net/2026/12/09/the-2026-national-champions/",
   "https://gymnasticscoaching.com/2026/12/11/daily-affirmations-for-children/",
   "https://doi.org/10.1007/s00426-026-02442-y",
-  "https://www.intlgymnast.com/interviews/winding-up-a-successful-2026-switzerlands-florian-langenegger-is-wound-up-for-2027/"
+  "https://www.intlgymnast.com/interviews/winding-up-a-successful-2026-switzerlands-florian-langenegger-is-wound-up-for-2027/",
+  "https://doi.org/10.3389/fspor.2025.1602058"
  ],
  "offset": 703888960,
  "drafts": {
@@ -558,7 +559,7 @@
    "media": true
   },
   "2026-12-12_maghrib": {
-   "status": "pending",
+   "status": "published",
    "link": "https://doi.org/10.3389/fspor.2025.1602058",
    "site": "europepmc",
    "title": "Biomechanics of landing in gymnasts: a scoping review",
@@ -576,7 +577,7 @@
    "media": true
   }
  },
- "last_site": "https://www.intlgymnast.com/",
+ "last_site": "europepmc",
  "prayer_times": {
   "2026-12-11": {
    "Fajr": "05:59",
