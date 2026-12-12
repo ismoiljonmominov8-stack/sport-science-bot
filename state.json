@@ -332,7 +332,8 @@
   "https://doi.org/10.1038/s41598-025-06839-4",
   "https://thegymter.net/2026/12/09/the-2026-national-champions/",
   "https://gymnasticscoaching.com/2026/12/11/daily-affirmations-for-children/",
-  "https://doi.org/10.1007/s00426-026-02442-y"
+  "https://doi.org/10.1007/s00426-026-02442-y",
+  "https://www.intlgymnast.com/interviews/winding-up-a-successful-2026-switzerlands-florian-langenegger-is-wound-up-for-2027/"
  ],
  "offset": 703888960,
  "drafts": {
@@ -554,7 +555,7 @@
    "media": false
   },
   "2026-12-12_asr": {
-   "status": "pending",
+   "status": "published",
    "link": "https://www.intlgymnast.com/interviews/winding-up-a-successful-2026-switzerlands-florian-langenegger-is-wound-up-for-2027/",
    "site": "https://www.intlgymnast.com/",
    "title": "Winding up a successful 2026, Switzerland’s Florian Langenegger is wound up for 2027",
@@ -572,7 +573,7 @@
    "media": true
   }
  },
- "last_site": "europepmc",
+ "last_site": "https://www.intlgymnast.com/",
  "prayer_times": {
   "2026-12-11": {
    "Fajr": "05:59",
