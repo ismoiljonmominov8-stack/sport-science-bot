@@ -571,6 +571,24 @@
    "auto": true,
    "created": "2026-12-12T13:40:38.521034+05:00",
    "media": true
+  },
+  "2026-12-12_maghrib": {
+   "status": "pending",
+   "link": "https://doi.org/10.3389/fspor.2025.1602058",
+   "site": "europepmc",
+   "title": "Biomechanics of landing in gymnasts: a scoping review",
+   "preview_ids": [
+    1654,
+    1655,
+    1656,
+    1657
+   ],
+   "button_id": 1658,
+   "publish_at": "2026-12-12T16:54:00+05:00",
+   "label": "Shom (16:54)",
+   "auto": true,
+   "created": "2026-12-12T15:58:22.159054+05:00",
+   "media": true
   }
  },
  "last_site": "https://www.intlgymnast.com/",
