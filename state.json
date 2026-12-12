@@ -567,6 +567,24 @@
    "auto": true,
    "created": "2026-12-12T11:32:57.269964+05:00",
    "media": false
+  },
+  "2026-12-12_asr": {
+   "status": "pending",
+   "link": "https://www.intlgymnast.com/interviews/winding-up-a-successful-2026-switzerlands-florian-langenegger-is-wound-up-for-2027/",
+   "site": "https://www.intlgymnast.com/",
+   "title": "Winding up a successful 2026, Switzerland’s Florian Langenegger is wound up for 2027",
+   "preview_ids": [
+    1649,
+    1650,
+    1651,
+    1652
+   ],
+   "button_id": 1653,
+   "publish_at": "2026-12-12T14:36:00+05:00",
+   "label": "Asr (14:36)",
+   "auto": true,
+   "created": "2026-12-12T13:40:38.521034+05:00",
+   "media": true
   }
  },
  "last_site": "europepmc",
