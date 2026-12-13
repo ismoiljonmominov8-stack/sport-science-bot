@@ -578,6 +578,22 @@
    "auto": true,
    "created": "2026-12-13T11:23:50.452771+05:00",
    "media": false
+  },
+  "2026-12-13_asr": {
+   "status": "pending",
+   "link": "https://doi.org/10.3389/fpsyg.2026.2012521",
+   "site": "europepmc",
+   "title": "Experiences and meanings of the functional-instrumental body in elite artistic gymnasts: a qualitative study",
+   "preview_ids": [
+    1669,
+    1670
+   ],
+   "button_id": 1671,
+   "publish_at": "2026-12-13T14:37:00+05:00",
+   "label": "Asr (14:37)",
+   "auto": true,
+   "created": "2026-12-13T13:40:03.067536+05:00",
+   "media": true
   }
  },
  "last_site": "https://www.gymnasticscoaching.com/feed/",
