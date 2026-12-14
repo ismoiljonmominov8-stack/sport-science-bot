@@ -583,6 +583,22 @@
    "auto": true,
    "created": "2026-12-13T17:44:21.080433+05:00",
    "media": true
+  },
+  "2026-12-14_fajr": {
+   "status": "pending",
+   "link": "https://gymnasticscoaching.com/2026/12/13/coach-david-kenwright-interview/",
+   "site": "https://www.gymnasticscoaching.com/feed/",
+   "title": "Coach David Kenwright interview",
+   "preview_ids": [
+    1685,
+    1686
+   ],
+   "button_id": 1687,
+   "publish_at": "2026-12-14T06:01:00+05:00",
+   "label": "Bomdod (06:01)",
+   "auto": true,
+   "created": "2026-12-14T05:05:22.834255+05:00",
+   "media": true
   }
  },
  "last_site": "https://www.thegymter.net/feed/",
