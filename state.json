@@ -584,6 +584,21 @@
    "auto": true,
    "created": "2026-12-14T11:30:21.491465+05:00",
    "media": false
+  },
+  "2026-12-14_asr": {
+   "status": "pending",
+   "link": "https://thegymter.net/2026/11/29/2026-bundesliga-finals-mens-results/",
+   "site": "https://www.thegymter.net/feed/",
+   "title": "2026 Bundesliga Finals Men’s Results",
+   "preview_ids": [
+    1695
+   ],
+   "button_id": 1696,
+   "publish_at": "2026-12-14T14:37:00+05:00",
+   "label": "Asr (14:37)",
+   "auto": true,
+   "created": "2026-12-14T13:45:06.117886+05:00",
+   "media": true
   }
  },
  "last_site": "europepmc",
