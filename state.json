@@ -344,7 +344,8 @@
   "https://gymnasticscoaching.com/2026/12/13/coach-david-kenwright-interview/",
   "https://doi.org/10.1016/j.jhsg.2026.101206",
   "https://thegymter.net/2026/11/29/2026-bundesliga-finals-mens-results/",
-  "https://doi.org/10.3390/nu17101699"
+  "https://doi.org/10.3390/nu17101699",
+  "https://gymnasticscoaching.com/2026/12/14/double-double-on-floor/"
  ],
  "offset": 703888960,
  "drafts": {
@@ -570,7 +571,7 @@
    "media": true
   },
   "2026-12-14_isha": {
-   "status": "pending",
+   "status": "published",
    "link": "https://gymnasticscoaching.com/2026/12/14/double-double-on-floor/",
    "site": "https://www.gymnasticscoaching.com/feed/",
    "title": "Double Double on Floor",
@@ -585,7 +586,7 @@
    "media": true
   }
  },
- "last_site": "europepmc",
+ "last_site": "https://www.gymnasticscoaching.com/feed/",
  "prayer_times": {
   "2026-12-13": {
    "Fajr": "06:00",
