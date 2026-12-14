@@ -342,7 +342,8 @@
   "https://gymnasticscoaching.com/2026/12/13/confidence-before-skills-coaching-fearful-beginners-through-their-first-back-handspring/",
   "https://thegymter.net/2026/12/07/2026-all-japan-team-event-championships-results/",
   "https://gymnasticscoaching.com/2026/12/13/coach-david-kenwright-interview/",
-  "https://doi.org/10.1016/j.jhsg.2026.101206"
+  "https://doi.org/10.1016/j.jhsg.2026.101206",
+  "https://thegymter.net/2026/11/29/2026-bundesliga-finals-mens-results/"
  ],
  "offset": 703888960,
  "drafts": {
@@ -571,7 +572,7 @@
    "media": false
   },
   "2026-12-14_asr": {
-   "status": "pending",
+   "status": "published",
    "link": "https://thegymter.net/2026/11/29/2026-bundesliga-finals-mens-results/",
    "site": "https://www.thegymter.net/feed/",
    "title": "2026 Bundesliga Finals Men’s Results",
@@ -586,7 +587,7 @@
    "media": true
   }
  },
- "last_site": "europepmc",
+ "last_site": "https://www.thegymter.net/feed/",
  "prayer_times": {
   "2026-12-13": {
    "Fajr": "06:00",
