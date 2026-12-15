@@ -570,8 +570,19 @@
    "media": true
   },
   "2026-12-15_asr": {
-   "status": "empty",
-   "created": "2026-12-15T13:37:08.234417+05:00"
+   "status": "pending",
+   "link": "https://doi.org/10.3390/nu17091468",
+   "site": "europepmc",
+   "title": "Evaluation of the Nutritional Education Program in Increasing Nutrition-Related Knowledge in a Group of Girls Aged 10-12 Years from Ballet School and Artistic Gymnastics Classes",
+   "preview_ids": [
+    1710
+   ],
+   "button_id": 1711,
+   "publish_at": "2026-12-15T14:37:00+05:00",
+   "label": "Asr (14:37)",
+   "auto": true,
+   "created": "2026-12-15T13:49:50.152598+05:00",
+   "media": true
   }
  },
  "last_site": "https://www.gymnasticscoaching.com/feed/",
