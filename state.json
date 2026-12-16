@@ -354,7 +354,8 @@
   "https://gymnasticscoaching.com/2026/12/15/shayla-worley-2006-bars/",
   "https://doi.org/10.3390/diagnostics15081007",
   "https://thegymter.net/2026/12/07/2026-all-japan-team-event-championships-mens-results/",
-  "https://doi.org/10.3390/jcm14082584"
+  "https://doi.org/10.3390/jcm14082584",
+  "https://gymnasticscoaching.com/2026/12/16/highest-floor-scores-2026/"
  ],
  "offset": 703888960,
  "drafts": {
@@ -571,7 +572,7 @@
    "media": true
   },
   "2026-12-16_isha": {
-   "status": "pending",
+   "status": "published",
    "link": "https://gymnasticscoaching.com/2026/12/16/highest-floor-scores-2026/",
    "site": "https://www.gymnasticscoaching.com/feed/",
    "title": "highest Floor scores 2026",
@@ -586,7 +587,7 @@
    "media": true
   }
  },
- "last_site": "europepmc",
+ "last_site": "https://www.gymnasticscoaching.com/feed/",
  "prayer_times": {
   "2026-12-15": {
    "Fajr": "06:02",
