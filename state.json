@@ -351,7 +351,8 @@
   "https://doi.org/10.3390/nu17091468",
   "https://gymnasticscoaching.com/2026/12/15/beam-just-dont-fall-%f0%9f%98%80/",
   "https://doi.org/10.3390/s25092667",
-  "https://gymnasticscoaching.com/2026/12/15/shayla-worley-2006-bars/"
+  "https://gymnasticscoaching.com/2026/12/15/shayla-worley-2006-bars/",
+  "https://doi.org/10.3390/diagnostics15081007"
  ],
  "offset": 703888960,
  "drafts": {
@@ -570,7 +571,7 @@
    "media": true
   },
   "2026-12-16_dhuhr": {
-   "status": "pending",
+   "status": "published",
    "link": "https://doi.org/10.3390/diagnostics15081007",
    "site": "europepmc",
    "title": "ECG Evolution in Elite Gymnasts: A Retrospective Analysis of Training Adaptations, Risk Prediction, and PPE Optimization",
@@ -585,7 +586,7 @@
    "media": true
   }
  },
- "last_site": "https://www.gymnasticscoaching.com/feed/",
+ "last_site": "europepmc",
  "prayer_times": {
   "2026-12-15": {
    "Fajr": "06:02",
