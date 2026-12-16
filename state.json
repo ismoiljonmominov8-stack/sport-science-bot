@@ -353,7 +353,8 @@
   "https://doi.org/10.3390/s25092667",
   "https://gymnasticscoaching.com/2026/12/15/shayla-worley-2006-bars/",
   "https://doi.org/10.3390/diagnostics15081007",
-  "https://thegymter.net/2026/12/07/2026-all-japan-team-event-championships-mens-results/"
+  "https://thegymter.net/2026/12/07/2026-all-japan-team-event-championships-mens-results/",
+  "https://doi.org/10.3390/jcm14082584"
  ],
  "offset": 703888960,
  "drafts": {
@@ -570,7 +571,7 @@
    "media": true
   },
   "2026-12-16_maghrib": {
-   "status": "pending",
+   "status": "published",
    "link": "https://doi.org/10.3390/jcm14082584",
    "site": "europepmc",
    "title": "Evaluation of Trunk Mobility in Spanish High-Level National Rhythmic Gymnastics Athletes with Low Back Pain: A Randomized Controlled Trial Comparing the Mézières Method and Isostretching Postures",
@@ -585,7 +586,7 @@
    "media": true
   }
  },
- "last_site": "https://www.thegymter.net/feed/",
+ "last_site": "europepmc",
  "prayer_times": {
   "2026-12-15": {
    "Fajr": "06:02",
