@@ -357,22 +357,6 @@
  ],
  "offset": 703888960,
  "drafts": {
-  "2026-12-13_maghrib": {
-   "status": "published",
-   "link": "https://gymnasticscoaching.com/2026/12/13/confidence-before-skills-coaching-fearful-beginners-through-their-first-back-handspring/",
-   "site": "https://www.gymnasticscoaching.com/feed/",
-   "title": "Confidence Before Skills: Coaching Fearful Beginners Through Their First Back Handspring",
-   "preview_ids": [
-    1678,
-    1679
-   ],
-   "button_id": 1680,
-   "publish_at": "2026-12-13T16:54:00+05:00",
-   "label": "Shom (16:54)",
-   "auto": true,
-   "created": "2026-12-13T16:04:38.512708+05:00",
-   "media": true
-  },
   "2026-12-13_isha": {
    "status": "published",
    "link": "https://thegymter.net/2026/12/07/2026-all-japan-team-event-championships-results/",
@@ -587,17 +571,17 @@
   },
   "2026-12-16_maghrib": {
    "status": "pending",
-   "link": "https://doi.org/10.3390/jcm14082584",
-   "site": "europepmc",
-   "title": "Evaluation of Trunk Mobility in Spanish High-Level National Rhythmic Gymnastics Athletes with Low Back Pain: A Randomized Controlled Trial Comparing the Mézières Method and Isostretching Postures",
+   "link": "https://gymnasticscoaching.com/2026/12/16/highest-floor-scores-2026/",
+   "site": "https://www.gymnasticscoaching.com/feed/",
+   "title": "highest Floor scores 2026",
    "preview_ids": [
-    1731
+    1733
    ],
-   "button_id": 1732,
+   "button_id": 1734,
    "publish_at": "2026-12-16T16:55:00+05:00",
    "label": "Shom (16:55)",
    "auto": true,
-   "created": "2026-12-16T16:08:21.210444+05:00",
+   "created": "2026-12-16T16:21:59.317916+05:00",
    "media": true
   }
  },
