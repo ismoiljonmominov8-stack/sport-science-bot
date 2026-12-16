@@ -352,7 +352,8 @@
   "https://gymnasticscoaching.com/2026/12/15/beam-just-dont-fall-%f0%9f%98%80/",
   "https://doi.org/10.3390/s25092667",
   "https://gymnasticscoaching.com/2026/12/15/shayla-worley-2006-bars/",
-  "https://doi.org/10.3390/diagnostics15081007"
+  "https://doi.org/10.3390/diagnostics15081007",
+  "https://thegymter.net/2026/12/07/2026-all-japan-team-event-championships-mens-results/"
  ],
  "offset": 703888960,
  "drafts": {
@@ -570,7 +571,7 @@
    "media": true
   },
   "2026-12-16_asr": {
-   "status": "pending",
+   "status": "published",
    "link": "https://thegymter.net/2026/12/07/2026-all-japan-team-event-championships-mens-results/",
    "site": "https://www.thegymter.net/feed/",
    "title": "2026 All-Japan Team & Event Championships Men’s Results",
@@ -585,7 +586,7 @@
    "media": true
   }
  },
- "last_site": "europepmc",
+ "last_site": "https://www.thegymter.net/feed/",
  "prayer_times": {
   "2026-12-15": {
    "Fajr": "06:02",
