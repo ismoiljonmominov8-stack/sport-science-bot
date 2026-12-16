@@ -350,7 +350,8 @@
   "https://gymnasticscoaching.com/2026/12/14/gymnastics-in-rotterdam-1926/",
   "https://doi.org/10.3390/nu17091468",
   "https://gymnasticscoaching.com/2026/12/15/beam-just-dont-fall-%f0%9f%98%80/",
-  "https://doi.org/10.3390/s25092667"
+  "https://doi.org/10.3390/s25092667",
+  "https://gymnasticscoaching.com/2026/12/15/shayla-worley-2006-bars/"
  ],
  "offset": 703888960,
  "drafts": {
@@ -569,7 +570,7 @@
    "media": true
   },
   "2026-12-16_fajr": {
-   "status": "pending",
+   "status": "published",
    "link": "https://gymnasticscoaching.com/2026/12/15/shayla-worley-2006-bars/",
    "site": "https://www.gymnasticscoaching.com/feed/",
    "title": "Shayla Worley – 2006 Bars",
@@ -584,7 +585,7 @@
    "media": true
   }
  },
- "last_site": "europepmc",
+ "last_site": "https://www.gymnasticscoaching.com/feed/",
  "prayer_times": {
   "2026-12-15": {
    "Fajr": "06:02",
