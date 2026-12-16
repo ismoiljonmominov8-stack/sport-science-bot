@@ -355,21 +355,6 @@
  ],
  "offset": 703888960,
  "drafts": {
-  "2026-12-13_dhuhr": {
-   "status": "published",
-   "link": "https://gymnasticscoaching.com/2026/12/12/ready-for-ncaa-gymnastics-2/",
-   "site": "https://www.gymnasticscoaching.com/feed/",
-   "title": "ready for NCAA Gymnastics?",
-   "preview_ids": [
-    1667
-   ],
-   "button_id": 1668,
-   "publish_at": "2026-12-13T12:17:00+05:00",
-   "label": "Peshin (12:17)",
-   "auto": true,
-   "created": "2026-12-13T11:23:50.452771+05:00",
-   "media": false
-  },
   "2026-12-13_asr": {
    "status": "published",
    "link": "https://doi.org/10.3389/fpsyg.2026.2012521",
@@ -590,13 +575,13 @@
    "site": "europepmc",
    "title": "ECG Evolution in Elite Gymnasts: A Retrospective Analysis of Training Adaptations, Risk Prediction, and PPE Optimization",
    "preview_ids": [
-    1723
+    1725
    ],
-   "button_id": 1724,
+   "button_id": 1726,
    "publish_at": "2026-12-16T12:19:00+05:00",
    "label": "Peshin (12:19)",
    "auto": true,
-   "created": "2026-12-16T11:25:10.269360+05:00",
+   "created": "2026-12-16T11:28:26.905105+05:00",
    "media": true
   }
  },
