@@ -584,6 +584,21 @@
    "auto": true,
    "created": "2026-12-16T13:47:19.387768+05:00",
    "media": true
+  },
+  "2026-12-16_maghrib": {
+   "status": "pending",
+   "link": "https://doi.org/10.3390/jcm14082584",
+   "site": "europepmc",
+   "title": "Evaluation of Trunk Mobility in Spanish High-Level National Rhythmic Gymnastics Athletes with Low Back Pain: A Randomized Controlled Trial Comparing the Mézières Method and Isostretching Postures",
+   "preview_ids": [
+    1731
+   ],
+   "button_id": 1732,
+   "publish_at": "2026-12-16T16:55:00+05:00",
+   "label": "Shom (16:55)",
+   "auto": true,
+   "created": "2026-12-16T16:08:21.210444+05:00",
+   "media": true
   }
  },
  "last_site": "https://www.thegymter.net/feed/",
