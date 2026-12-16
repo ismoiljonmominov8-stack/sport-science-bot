@@ -354,23 +354,6 @@
  ],
  "offset": 703888960,
  "drafts": {
-  "2026-12-13_fajr": {
-   "status": "published",
-   "link": "https://doi.org/10.1038/s41598-025-05939-5",
-   "site": "europepmc",
-   "title": "Using structural equation modelling to reassess bias in judging the vault event in men's artistic gymnastics",
-   "preview_ids": [
-    1661,
-    1662,
-    1663
-   ],
-   "button_id": 1664,
-   "publish_at": "2026-12-13T06:00:00+05:00",
-   "label": "Bomdod (06:00)",
-   "auto": true,
-   "created": "2026-12-13T05:02:58.969159+05:00",
-   "media": true
-  },
   "2026-12-13_dhuhr": {
    "status": "published",
    "link": "https://gymnasticscoaching.com/2026/12/12/ready-for-ncaa-gymnastics-2/",
