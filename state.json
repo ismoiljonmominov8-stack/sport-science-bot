@@ -589,6 +589,24 @@
    "auto": true,
    "created": "2026-12-17T11:24:05.060939+05:00",
    "media": true
+  },
+  "2026-12-17_asr": {
+   "status": "pending",
+   "link": "https://www.insidegymnastics.com/news-features/kangaroo-hoppers-bring-the-joy-of-gymnastics-home-this-christmas/",
+   "site": "https://www.insidegymnastics.com/feed/",
+   "title": "Kangaroo Hoppers: Bring the Joy of Gymnastics Home This Christmas",
+   "preview_ids": [
+    1750,
+    1751,
+    1752,
+    1753
+   ],
+   "button_id": 1754,
+   "publish_at": "2026-12-17T14:38:00+05:00",
+   "label": "Asr (14:38)",
+   "auto": true,
+   "created": "2026-12-17T13:42:59.107626+05:00",
+   "media": true
   }
  },
  "last_site": "https://www.gymnasticscoaching.com/feed/",
