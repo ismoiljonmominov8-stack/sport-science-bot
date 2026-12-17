@@ -359,7 +359,8 @@
   "https://www.intlgymnast.com/interviews/kazakhstans-nurtan-idrissov-i-will-be-able-to-show-an-even-stronger-side-of-myself/",
   "https://gymnasticscoaching.com/2026/12/16/highest-bars-scores-2026/",
   "https://www.insidegymnastics.com/news-features/kangaroo-hoppers-bring-the-joy-of-gymnastics-home-this-christmas/",
-  "https://gymnasticscoaching.com/2026/12/17/mechanics-of-manna/"
+  "https://gymnasticscoaching.com/2026/12/17/mechanics-of-manna/",
+  "https://doi.org/10.3389/fspor.2025.1519365"
  ],
  "offset": 703888960,
  "drafts": {
@@ -581,7 +582,7 @@
    "media": false
   },
   "2026-12-17_isha": {
-   "status": "pending",
+   "status": "published",
    "link": "https://doi.org/10.3389/fspor.2025.1519365",
    "site": "europepmc",
    "title": "Enhancing the learning of sports skills through verbal feedback",
@@ -599,7 +600,7 @@
    "media": true
   }
  },
- "last_site": "https://www.gymnasticscoaching.com/feed/",
+ "last_site": "europepmc",
  "prayer_times": {
   "2026-12-16": {
    "Fajr": "06:02",
