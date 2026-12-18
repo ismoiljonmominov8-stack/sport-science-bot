@@ -592,17 +592,18 @@
   },
   "2026-12-18_maghrib": {
    "status": "pending",
-   "link": "https://gymnasticscoaching.com/2026/12/18/pirouetting-backpack-for-bars/",
+   "link": "https://gymnasticscoaching.com/2026/12/18/coach-derick-scholtz-interview/",
    "site": "https://www.gymnasticscoaching.com/feed/",
-   "title": "Pirouetting Backpack for Bars",
+   "title": "Coach Derick Scholtz interview",
    "preview_ids": [
-    1777
+    1779,
+    1780
    ],
-   "button_id": 1778,
+   "button_id": 1781,
    "publish_at": "2026-12-18T16:56:00+05:00",
    "label": "Shom (16:56)",
    "auto": true,
-   "created": "2026-12-18T16:06:31.156604+05:00",
+   "created": "2026-12-18T16:17:35.176384+05:00",
    "media": true
   }
  },
