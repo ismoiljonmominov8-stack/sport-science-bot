@@ -606,6 +606,21 @@
    "auto": true,
    "created": "2026-12-18T16:17:35.176384+05:00",
    "media": true
+  },
+  "2026-12-18_isha": {
+   "status": "pending",
+   "link": "https://doi.org/10.1002/pmrj.13350",
+   "site": "europepmc",
+   "title": "Assessing the beliefs and impacts of strength training in a Division I collegiate gymnastics team",
+   "preview_ids": [
+    1782
+   ],
+   "button_id": 1783,
+   "publish_at": "2026-12-18T18:30:00+05:00",
+   "label": "Xufton (18:30)",
+   "auto": true,
+   "created": "2026-12-18T17:33:51.700356+05:00",
+   "media": false
   }
  },
  "last_site": "https://www.gymnasticscoaching.com/feed/",
