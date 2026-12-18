@@ -368,21 +368,6 @@
  ],
  "offset": 703888960,
  "drafts": {
-  "2026-12-15_isha": {
-   "status": "published",
-   "link": "https://doi.org/10.3390/s25092667",
-   "site": "europepmc",
-   "title": "Kinematic Analysis of Free Vertical Split with 720° Turn in Elite Chinese Rhythmic Gymnastics",
-   "preview_ids": [
-    1719
-   ],
-   "button_id": 1720,
-   "publish_at": "2026-12-15T18:29:00+05:00",
-   "label": "Xufton (18:29)",
-   "auto": true,
-   "created": "2026-12-15T17:35:27.255545+05:00",
-   "media": true
-  },
   "2026-12-16_fajr": {
    "status": "published",
    "link": "https://gymnasticscoaching.com/2026/12/15/shayla-worley-2006-bars/",
@@ -613,13 +598,13 @@
    "site": "europepmc",
    "title": "Assessing the beliefs and impacts of strength training in a Division I collegiate gymnastics team",
    "preview_ids": [
-    1782
+    1784
    ],
-   "button_id": 1783,
+   "button_id": 1785,
    "publish_at": "2026-12-18T18:30:00+05:00",
    "label": "Xufton (18:30)",
    "auto": true,
-   "created": "2026-12-18T17:33:51.700356+05:00",
+   "created": "2026-12-18T17:42:48.118957+05:00",
    "media": false
   }
  },
