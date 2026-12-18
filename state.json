@@ -365,21 +365,6 @@
  ],
  "offset": 703888960,
  "drafts": {
-  "2026-12-15_dhuhr": {
-   "status": "published",
-   "link": "https://gymnasticscoaching.com/2026/12/14/gymnastics-in-rotterdam-1926/",
-   "site": "https://www.gymnasticscoaching.com/feed/",
-   "title": "Gymnastics in Rotterdam (1926?)",
-   "preview_ids": [
-    1707
-   ],
-   "button_id": 1708,
-   "publish_at": "2026-12-15T12:18:00+05:00",
-   "label": "Peshin (12:18)",
-   "auto": true,
-   "created": "2026-12-15T11:30:13.623843+05:00",
-   "media": true
-  },
   "2026-12-15_asr": {
    "status": "published",
    "link": "https://doi.org/10.3390/nu17091468",
