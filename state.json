@@ -598,6 +598,21 @@
    "auto": true,
    "created": "2026-12-17T17:42:11.318956+05:00",
    "media": true
+  },
+  "2026-12-18_fajr": {
+   "status": "pending",
+   "link": "https://gymnasticscoaching.com/2026/12/17/world-gymnastics-wtc-newsletter-dec-2026/",
+   "site": "https://www.gymnasticscoaching.com/feed/",
+   "title": "World Gymnastics WTC Newsletter Dec. 2026",
+   "preview_ids": [
+    1765
+   ],
+   "button_id": 1766,
+   "publish_at": "2026-12-18T06:04:00+05:00",
+   "label": "Bomdod (06:04)",
+   "auto": true,
+   "created": "2026-12-18T05:10:22.277796+05:00",
+   "media": false
   }
  },
  "last_site": "europepmc",
