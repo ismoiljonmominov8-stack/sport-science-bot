@@ -361,7 +361,8 @@
   "https://www.insidegymnastics.com/news-features/kangaroo-hoppers-bring-the-joy-of-gymnastics-home-this-christmas/",
   "https://gymnasticscoaching.com/2026/12/17/mechanics-of-manna/",
   "https://doi.org/10.3389/fspor.2025.1519365",
-  "https://gymnasticscoaching.com/2026/12/17/world-gymnastics-wtc-newsletter-dec-2026/"
+  "https://gymnasticscoaching.com/2026/12/17/world-gymnastics-wtc-newsletter-dec-2026/",
+  "https://www.insidegymnastics.com/news-features/oklahoma-womens-gymnastics-tops-2027-wcga-preseason-coaches-poll/"
  ],
  "offset": 703888960,
  "drafts": {
@@ -586,7 +587,7 @@
    "media": false
   },
   "2026-12-18_dhuhr": {
-   "status": "pending",
+   "status": "published",
    "link": "https://www.insidegymnastics.com/news-features/oklahoma-womens-gymnastics-tops-2027-wcga-preseason-coaches-poll/",
    "site": "https://www.insidegymnastics.com/feed/",
    "title": "Defending Champ Oklahoma Tops 2027 WCGA Preseason Poll",
@@ -603,7 +604,7 @@
    "media": true
   }
  },
- "last_site": "https://www.gymnasticscoaching.com/feed/",
+ "last_site": "https://www.insidegymnastics.com/feed/",
  "prayer_times": {
   "2026-12-17": {
    "Fajr": "06:03",
