@@ -610,6 +610,21 @@
    "auto": true,
    "created": "2026-12-19T11:39:01.882465+05:00",
    "media": true
+  },
+  "2026-12-19_asr": {
+   "status": "pending",
+   "link": "https://thegymter.net/2026/12/18/turning-senior-in-2027/",
+   "site": "https://www.thegymter.net/feed/",
+   "title": "Turning Senior in 2027",
+   "preview_ids": [
+    1796
+   ],
+   "button_id": 1797,
+   "publish_at": "2026-12-19T14:38:00+05:00",
+   "label": "Asr (14:38)",
+   "auto": true,
+   "created": "2026-12-19T13:43:46.379465+05:00",
+   "media": true
   }
  },
  "last_site": "europepmc",
