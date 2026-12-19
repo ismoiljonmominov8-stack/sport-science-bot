@@ -365,7 +365,8 @@
   "https://www.insidegymnastics.com/news-features/oklahoma-womens-gymnastics-tops-2027-wcga-preseason-coaches-poll/",
   "https://doi.org/10.3389/fspor.2026.1806965",
   "https://gymnasticscoaching.com/2026/12/18/coach-derick-scholtz-interview/",
-  "https://doi.org/10.1002/pmrj.13350"
+  "https://doi.org/10.1002/pmrj.13350",
+  "https://gymnasticscoaching.com/2026/12/18/pirouetting-backpack-for-bars/"
  ],
  "offset": 703888960,
  "drafts": {
@@ -594,7 +595,7 @@
    "media": false
   },
   "2026-12-19_fajr": {
-   "status": "pending",
+   "status": "published",
    "link": "https://gymnasticscoaching.com/2026/12/18/pirouetting-backpack-for-bars/",
    "site": "https://www.gymnasticscoaching.com/feed/",
    "title": "Pirouetting Backpack for Bars",
@@ -609,7 +610,7 @@
    "media": true
   }
  },
- "last_site": "europepmc",
+ "last_site": "https://www.gymnasticscoaching.com/feed/",
  "prayer_times": {
   "2026-12-18": {
    "Fajr": "06:04",
