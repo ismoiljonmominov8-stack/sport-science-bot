@@ -367,7 +367,8 @@
   "https://gymnasticscoaching.com/2026/12/18/coach-derick-scholtz-interview/",
   "https://doi.org/10.1002/pmrj.13350",
   "https://gymnasticscoaching.com/2026/12/18/pirouetting-backpack-for-bars/",
-  "https://doi.org/10.3389/fpsyg.2025.1549741"
+  "https://doi.org/10.3389/fpsyg.2025.1549741",
+  "https://thegymter.net/2026/12/18/turning-senior-in-2027/"
  ],
  "offset": 703888960,
  "drafts": {
@@ -597,7 +598,7 @@
    "media": true
   },
   "2026-12-19_asr": {
-   "status": "pending",
+   "status": "published",
    "link": "https://thegymter.net/2026/12/18/turning-senior-in-2027/",
    "site": "https://www.thegymter.net/feed/",
    "title": "Turning Senior in 2027",
@@ -612,7 +613,7 @@
    "media": true
   }
  },
- "last_site": "europepmc",
+ "last_site": "https://www.thegymter.net/feed/",
  "prayer_times": {
   "2026-12-18": {
    "Fajr": "06:04",
