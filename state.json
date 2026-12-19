@@ -366,7 +366,8 @@
   "https://doi.org/10.3389/fspor.2026.1806965",
   "https://gymnasticscoaching.com/2026/12/18/coach-derick-scholtz-interview/",
   "https://doi.org/10.1002/pmrj.13350",
-  "https://gymnasticscoaching.com/2026/12/18/pirouetting-backpack-for-bars/"
+  "https://gymnasticscoaching.com/2026/12/18/pirouetting-backpack-for-bars/",
+  "https://doi.org/10.3389/fpsyg.2025.1549741"
  ],
  "offset": 703888960,
  "drafts": {
@@ -595,7 +596,7 @@
    "media": true
   },
   "2026-12-19_dhuhr": {
-   "status": "pending",
+   "status": "published",
    "link": "https://doi.org/10.3389/fpsyg.2025.1549741",
    "site": "europepmc",
    "title": "Effect of gymnastics on balance ability in children aged three to six years",
@@ -611,7 +612,7 @@
    "media": true
   }
  },
- "last_site": "https://www.gymnasticscoaching.com/feed/",
+ "last_site": "europepmc",
  "prayer_times": {
   "2026-12-18": {
    "Fajr": "06:04",
