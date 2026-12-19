@@ -369,21 +369,6 @@
  ],
  "offset": 703888960,
  "drafts": {
-  "2026-12-16_fajr": {
-   "status": "published",
-   "link": "https://gymnasticscoaching.com/2026/12/15/shayla-worley-2006-bars/",
-   "site": "https://www.gymnasticscoaching.com/feed/",
-   "title": "Shayla Worley – 2006 Bars",
-   "preview_ids": [
-    1721
-   ],
-   "button_id": 1722,
-   "publish_at": "2026-12-16T06:02:00+05:00",
-   "label": "Bomdod (06:02)",
-   "auto": true,
-   "created": "2026-12-16T05:07:05.201534+05:00",
-   "media": true
-  },
   "2026-12-16_dhuhr": {
    "status": "published",
    "link": "https://doi.org/10.3390/diagnostics15081007",
@@ -614,13 +599,13 @@
    "site": "https://www.gymnasticscoaching.com/feed/",
    "title": "Pirouetting Backpack for Bars",
    "preview_ids": [
-    1786
+    1788
    ],
-   "button_id": 1787,
+   "button_id": 1789,
    "publish_at": "2026-12-19T06:04:00+05:00",
    "label": "Bomdod (06:04)",
    "auto": true,
-   "created": "2026-12-19T05:09:57.147527+05:00",
+   "created": "2026-12-19T05:12:54.383661+05:00",
    "media": true
   }
  },
