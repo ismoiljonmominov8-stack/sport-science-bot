@@ -612,6 +612,21 @@
    "auto": true,
    "created": "2026-12-20T05:11:17.485236+05:00",
    "media": true
+  },
+  "2026-12-20_dhuhr": {
+   "status": "pending",
+   "link": "https://doi.org/10.3390/jfmk10010085",
+   "site": "europepmc",
+   "title": "Gross-Motor Coordination and Executive Functions Development in Soccer and Artistic Gymnastics Preadolescent Female Athletes",
+   "preview_ids": [
+    1813
+   ],
+   "button_id": 1814,
+   "publish_at": "2026-12-20T12:21:00+05:00",
+   "label": "Peshin (12:21)",
+   "auto": true,
+   "created": "2026-12-20T11:24:44.210884+05:00",
+   "media": true
   }
  },
  "last_site": "https://www.gymnasticscoaching.com/feed/",
