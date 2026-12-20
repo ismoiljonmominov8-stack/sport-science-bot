@@ -614,6 +614,21 @@
    "auto": true,
    "created": "2026-12-19T17:37:58.025802+05:00",
    "media": false
+  },
+  "2026-12-20_fajr": {
+   "status": "pending",
+   "link": "https://gymnasticscoaching.com/2026/12/19/highest-beam-scores-2026/",
+   "site": "https://www.gymnasticscoaching.com/feed/",
+   "title": "highest Beam scores 2026",
+   "preview_ids": [
+    1809
+   ],
+   "button_id": 1810,
+   "publish_at": "2026-12-20T06:05:00+05:00",
+   "label": "Bomdod (06:05)",
+   "auto": true,
+   "created": "2026-12-20T05:08:38.187073+05:00",
+   "media": true
   }
  },
  "last_site": "europepmc",
