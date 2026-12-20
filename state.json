@@ -370,7 +370,8 @@
   "https://doi.org/10.3389/fpsyg.2025.1549741",
   "https://thegymter.net/2026/12/18/turning-senior-in-2027/",
   "https://gymnasticscoaching.com/2026/12/19/osgood-schlatter-in-gymnasts-training-around-growth-related-knee-pain/",
-  "https://doi.org/10.1021/acssensors.5c00448"
+  "https://doi.org/10.1021/acssensors.5c00448",
+  "https://gymnasticscoaching.com/2026/12/19/highest-beam-scores-2026/"
  ],
  "offset": 703888960,
  "drafts": {
@@ -598,7 +599,7 @@
    "media": false
   },
   "2026-12-20_fajr": {
-   "status": "pending",
+   "status": "published",
    "link": "https://gymnasticscoaching.com/2026/12/19/highest-beam-scores-2026/",
    "site": "https://www.gymnasticscoaching.com/feed/",
    "title": "highest Beam scores 2026",
@@ -613,7 +614,7 @@
    "media": true
   }
  },
- "last_site": "europepmc",
+ "last_site": "https://www.gymnasticscoaching.com/feed/",
  "prayer_times": {
   "2026-12-19": {
    "Fajr": "06:04",
