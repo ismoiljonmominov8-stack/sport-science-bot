@@ -587,6 +587,21 @@
   "2026-12-20_asr": {
    "status": "empty",
    "created": "2026-12-20T13:39:42.683788+05:00"
+  },
+  "2026-12-20_maghrib": {
+   "status": "pending",
+   "link": "https://doi.org/10.3390/jfmk10010085",
+   "site": "europepmc",
+   "title": "Gross-Motor Coordination and Executive Functions Development in Soccer and Artistic Gymnastics Preadolescent Female Athletes",
+   "preview_ids": [
+    1817
+   ],
+   "button_id": 1818,
+   "publish_at": "2026-12-20T16:56:00+05:00",
+   "label": "Shom (16:56)",
+   "auto": true,
+   "created": "2026-12-20T15:58:22.696079+05:00",
+   "media": true
   }
  },
  "last_site": "https://www.gymnasticscoaching.com/feed/",
