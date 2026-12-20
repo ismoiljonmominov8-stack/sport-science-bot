@@ -372,7 +372,8 @@
   "https://gymnasticscoaching.com/2026/12/19/osgood-schlatter-in-gymnasts-training-around-growth-related-knee-pain/",
   "https://doi.org/10.1021/acssensors.5c00448",
   "https://gymnasticscoaching.com/2026/12/19/highest-beam-scores-2026/",
-  "https://doi.org/10.3390/jfmk10010085"
+  "https://doi.org/10.3390/jfmk10010085",
+  "https://www.intlgymnast.com/main/international-gymnast-online-visits-the-oksana-chusovitina-school-of-gymnastics-in-tashkent-uzbekistan/"
  ],
  "offset": 703888960,
  "drafts": {
@@ -572,7 +573,7 @@
    "media": true
   },
   "2026-12-20_isha": {
-   "status": "pending",
+   "status": "published",
    "link": "https://www.intlgymnast.com/main/international-gymnast-online-visits-the-oksana-chusovitina-school-of-gymnastics-in-tashkent-uzbekistan/",
    "site": "https://www.intlgymnast.com/",
    "title": "International Gymnast Online visits the Oksana Chusovitina School of Gymnastics in Tashkent, Uzbekistan",
@@ -590,7 +591,7 @@
    "media": true
   }
  },
- "last_site": "europepmc",
+ "last_site": "https://www.intlgymnast.com/",
  "prayer_times": {
   "2026-12-19": {
    "Fajr": "06:04",
