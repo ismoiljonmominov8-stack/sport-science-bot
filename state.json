@@ -592,6 +592,22 @@
    "auto": true,
    "created": "2026-12-21T11:24:52.051537+05:00",
    "media": true
+  },
+  "2026-12-21_asr": {
+   "status": "pending",
+   "link": "https://gymnasticscoaching.com/2026/12/20/european-games-istanbul-27-gymnastics-disciplines/",
+   "site": "https://www.gymnasticscoaching.com/feed/",
+   "title": "European Games Istanbul ’27 Gymnastics Disciplines",
+   "preview_ids": [
+    1835,
+    1836
+   ],
+   "button_id": 1837,
+   "publish_at": "2026-12-21T14:39:00+05:00",
+   "label": "Asr (14:39)",
+   "auto": true,
+   "created": "2026-12-21T13:46:44.081518+05:00",
+   "media": true
   }
  },
  "last_site": "europepmc",
