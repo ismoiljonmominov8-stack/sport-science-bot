@@ -377,21 +377,6 @@
  ],
  "offset": 703888960,
  "drafts": {
-  "2026-12-18_fajr": {
-   "status": "published",
-   "link": "https://gymnasticscoaching.com/2026/12/17/world-gymnastics-wtc-newsletter-dec-2026/",
-   "site": "https://www.gymnasticscoaching.com/feed/",
-   "title": "World Gymnastics WTC Newsletter Dec. 2026",
-   "preview_ids": [
-    1767
-   ],
-   "button_id": 1768,
-   "publish_at": "2026-12-18T06:04:00+05:00",
-   "label": "Bomdod (06:04)",
-   "auto": true,
-   "created": "2026-12-18T05:11:38.055948+05:00",
-   "media": false
-  },
   "2026-12-18_dhuhr": {
    "status": "published",
    "link": "https://www.insidegymnastics.com/news-features/oklahoma-womens-gymnastics-tops-2027-wcga-preseason-coaches-poll/",
@@ -596,13 +581,13 @@
    "site": "https://www.gymnasticscoaching.com/feed/",
    "title": "5 rare Bar skills",
    "preview_ids": [
-    1826
+    1828
    ],
-   "button_id": 1827,
+   "button_id": 1829,
    "publish_at": "2026-12-21T06:05:00+05:00",
    "label": "Bomdod (06:05)",
    "auto": true,
-   "created": "2026-12-21T05:08:34.478170+05:00",
+   "created": "2026-12-21T05:15:45.827732+05:00",
    "media": true
   }
  },
