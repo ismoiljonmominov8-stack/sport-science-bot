@@ -590,6 +590,24 @@
    "auto": true,
    "created": "2026-12-21T05:08:34.478170+05:00",
    "media": true
+  },
+  "2026-12-21_dhuhr": {
+   "status": "pending",
+   "link": "https://doi.org/10.1519/jsc.0000000000005074",
+   "site": "europepmc",
+   "title": "Electromyographic Analysis of the Support Scale in Gymnastics and Its Related Preconditioning Strengthening Exercises",
+   "preview_ids": [
+    1830,
+    1831,
+    1832,
+    1833
+   ],
+   "button_id": 1834,
+   "publish_at": "2026-12-21T12:21:00+05:00",
+   "label": "Peshin (12:21)",
+   "auto": true,
+   "created": "2026-12-21T11:24:52.051537+05:00",
+   "media": true
   }
  },
  "last_site": "https://www.gymnasticscoaching.com/feed/",
