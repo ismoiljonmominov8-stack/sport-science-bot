@@ -601,19 +601,17 @@
   },
   "2026-12-22_isha": {
    "status": "pending",
-   "link": "https://doi.org/10.3389/fphys.2024.1434918",
-   "site": "europepmc",
-   "title": "The effect of instability resistance training on balance ability among athletes: a systematic review",
+   "link": "https://thegymter.net/2026/12/06/2026-baborka-cup-mens-results/",
+   "site": "https://www.thegymter.net/feed/",
+   "title": "2026 Baborka Cup Men’s Results",
    "preview_ids": [
-    1871,
-    1872,
-    1873
+    1875
    ],
-   "button_id": 1874,
+   "button_id": 1876,
    "publish_at": "2026-12-22T18:32:00+05:00",
    "label": "Xufton (18:32)",
    "auto": true,
-   "created": "2026-12-22T17:35:45.109848+05:00",
+   "created": "2026-12-22T17:38:03.129815+05:00",
    "media": true
   }
  },
