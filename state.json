@@ -599,6 +599,21 @@
    "auto": true,
    "created": "2026-12-22T17:38:03.129815+05:00",
    "media": true
+  },
+  "2026-12-23_fajr": {
+   "status": "pending",
+   "link": "https://doi.org/10.1136/bmjsem-2025-002587",
+   "site": "europepmc",
+   "title": "Early specialisation in young gymnasts: a mixed methods study protocol",
+   "preview_ids": [
+    1877
+   ],
+   "button_id": 1878,
+   "publish_at": "2026-12-23T06:06:00+05:00",
+   "label": "Bomdod (06:06)",
+   "auto": true,
+   "created": "2026-12-23T05:07:50.558464+05:00",
+   "media": false
   }
  },
  "last_site": "https://www.thegymter.net/feed/",
