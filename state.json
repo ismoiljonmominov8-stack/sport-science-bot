@@ -384,7 +384,8 @@
   "https://doi.org/10.3390/life15020172",
   "https://gymnasticscoaching.com/2026/12/22/female-gymnasts-training-triple-back/",
   "https://thegymter.net/2026/12/06/2026-baborka-cup-mens-results/",
-  "https://doi.org/10.1136/bmjsem-2025-002587"
+  "https://doi.org/10.1136/bmjsem-2025-002587",
+  "https://gymnasticscoaching.com/2026/12/22/lsu-jay-clark-interview/"
  ],
  "offset": 703888960,
  "drafts": {
@@ -598,7 +599,7 @@
    "media": false
   },
   "2026-12-23_dhuhr": {
-   "status": "pending",
+   "status": "published",
    "link": "https://gymnasticscoaching.com/2026/12/22/lsu-jay-clark-interview/",
    "site": "https://www.gymnasticscoaching.com/feed/",
    "title": "LSU – Jay Clark interview",
@@ -613,7 +614,7 @@
    "media": true
   }
  },
- "last_site": "europepmc",
+ "last_site": "https://www.gymnasticscoaching.com/feed/",
  "prayer_times": {
   "2026-12-22": {
    "Fajr": "06:06",
