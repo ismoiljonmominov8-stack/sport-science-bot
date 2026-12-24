@@ -625,6 +625,21 @@
    "auto": true,
    "created": "2026-12-24T13:43:43.415873+05:00",
    "media": true
+  },
+  "2026-12-24_maghrib": {
+   "status": "pending",
+   "link": "https://thegymter.net/2026/12/06/2026-baborka-cup-results/",
+   "site": "https://www.thegymter.net/feed/",
+   "title": "2026 Baborka Cup Results",
+   "preview_ids": [
+    1906
+   ],
+   "button_id": 1907,
+   "publish_at": "2026-12-24T16:58:00+05:00",
+   "label": "Shom (16:58)",
+   "auto": true,
+   "created": "2026-12-24T16:00:00.198463+05:00",
+   "media": true
   }
  },
  "last_site": "https://www.gymnasticscoaching.com/feed/",
