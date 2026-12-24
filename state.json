@@ -392,7 +392,8 @@
   "https://gymnasticscoaching.com/2026/12/23/a-spieth-christmas-story/",
   "https://thegymter.net/2026/12/08/2026-2027-european-club-cup-round-3-results/",
   "https://gymnasticscoaching.com/2026/12/20/protect-college-sports-act-20-foreign-students-maximum-on-ncaa-teams/",
-  "https://thegymter.net/2026/12/06/2026-baborka-cup-results/"
+  "https://thegymter.net/2026/12/06/2026-baborka-cup-results/",
+  "https://gymnasticscoaching.com/2026/12/24/hayabusa-s-c-japans-first-professional-gymnastics-team/"
  ],
  "offset": 703888960,
  "drafts": {
@@ -610,7 +611,7 @@
    "media": true
   },
   "2026-12-24_isha": {
-   "status": "pending",
+   "status": "published",
    "link": "https://gymnasticscoaching.com/2026/12/24/hayabusa-s-c-japans-first-professional-gymnastics-team/",
    "site": "https://www.gymnasticscoaching.com/feed/",
    "title": "Hayabusa S.C. – Japan’s first professional gymnastics team",
@@ -626,7 +627,7 @@
    "media": true
   }
  },
- "last_site": "https://www.thegymter.net/feed/",
+ "last_site": "https://www.gymnasticscoaching.com/feed/",
  "prayer_times": {
   "2026-12-23": {
    "Fajr": "06:06",
