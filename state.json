@@ -391,7 +391,8 @@
   "https://www.insidegymnastics.com/news-features/vote-now-2026-readers-choice-awards/",
   "https://gymnasticscoaching.com/2026/12/23/a-spieth-christmas-story/",
   "https://thegymter.net/2026/12/08/2026-2027-european-club-cup-round-3-results/",
-  "https://gymnasticscoaching.com/2026/12/20/protect-college-sports-act-20-foreign-students-maximum-on-ncaa-teams/"
+  "https://gymnasticscoaching.com/2026/12/20/protect-college-sports-act-20-foreign-students-maximum-on-ncaa-teams/",
+  "https://thegymter.net/2026/12/06/2026-baborka-cup-results/"
  ],
  "offset": 703888960,
  "drafts": {
@@ -609,7 +610,7 @@
    "media": true
   },
   "2026-12-24_maghrib": {
-   "status": "pending",
+   "status": "published",
    "link": "https://thegymter.net/2026/12/06/2026-baborka-cup-results/",
    "site": "https://www.thegymter.net/feed/",
    "title": "2026 Baborka Cup Results",
@@ -624,7 +625,7 @@
    "media": true
   }
  },
- "last_site": "https://www.gymnasticscoaching.com/feed/",
+ "last_site": "https://www.thegymter.net/feed/",
  "prayer_times": {
   "2026-12-23": {
    "Fajr": "06:06",
