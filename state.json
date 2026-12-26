@@ -400,7 +400,8 @@
   "https://gymnasticscoaching.com/2026/12/25/merry-christmas-happy-holidays-2/",
   "https://doi.org/10.1186/s40337-025-01218-w",
   "https://gymnasticscoaching.com/2026/12/25/deck-the-halls-with-blythe-ollie/",
-  "https://doi.org/10.3390/ijerph22010013"
+  "https://doi.org/10.3390/ijerph22010013",
+  "https://thegymter.net/2026/12/06/2027-top-12-series-2-results/"
  ],
  "offset": 703888960,
  "drafts": {
@@ -626,7 +627,7 @@
    "media": true
   },
   "2026-12-26_asr": {
-   "status": "pending",
+   "status": "published",
    "link": "https://thegymter.net/2026/12/06/2027-top-12-series-2-results/",
    "site": "https://www.thegymter.net/feed/",
    "title": "2027 Top 12 Series 2 Results",
@@ -641,7 +642,7 @@
    "media": true
   }
  },
- "last_site": "europepmc",
+ "last_site": "https://www.thegymter.net/feed/",
  "prayer_times": {
   "2026-12-25": {
    "Fajr": "06:07",
