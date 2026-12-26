@@ -638,6 +638,22 @@
    "auto": true,
    "created": "2026-12-25T17:45:19.792005+05:00",
    "media": false
+  },
+  "2026-12-26_fajr": {
+   "status": "pending",
+   "link": "https://gymnasticscoaching.com/2026/12/25/deck-the-halls-with-blythe-ollie/",
+   "site": "https://www.gymnasticscoaching.com/feed/",
+   "title": "Deck the Halls with Blythe & Ollie",
+   "preview_ids": [
+    1950,
+    1951
+   ],
+   "button_id": 1952,
+   "publish_at": "2026-12-26T06:08:00+05:00",
+   "label": "Bomdod (06:08)",
+   "auto": true,
+   "created": "2026-12-26T05:08:31.818354+05:00",
+   "media": true
   }
  },
  "last_site": "europepmc",
