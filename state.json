@@ -398,7 +398,8 @@
   "https://gymnasticscoaching.com/2026/12/24/bbs-clickable-college-gymnastics-code/",
   "https://www.intlgymnast.com/main/youth-olympic-games-finalist-samuel-wachter-of-austria-i-thrive-on-competition/",
   "https://gymnasticscoaching.com/2026/12/25/merry-christmas-happy-holidays-2/",
-  "https://doi.org/10.1186/s40337-025-01218-w"
+  "https://doi.org/10.1186/s40337-025-01218-w",
+  "https://gymnasticscoaching.com/2026/12/25/deck-the-halls-with-blythe-ollie/"
  ],
  "offset": 703888960,
  "drafts": {
@@ -625,7 +626,7 @@
    "media": false
   },
   "2026-12-26_fajr": {
-   "status": "pending",
+   "status": "published",
    "link": "https://gymnasticscoaching.com/2026/12/25/deck-the-halls-with-blythe-ollie/",
    "site": "https://www.gymnasticscoaching.com/feed/",
    "title": "Deck the Halls with Blythe & Ollie",
@@ -641,7 +642,7 @@
    "media": true
   }
  },
- "last_site": "europepmc",
+ "last_site": "https://www.gymnasticscoaching.com/feed/",
  "prayer_times": {
   "2026-12-25": {
    "Fajr": "06:07",
