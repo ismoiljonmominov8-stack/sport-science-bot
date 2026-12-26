@@ -640,6 +640,21 @@
    "auto": true,
    "created": "2026-12-26T14:04:42.423464+05:00",
    "media": true
+  },
+  "2026-12-26_maghrib": {
+   "status": "pending",
+   "link": "https://doi.org/10.5114/jhk/193536",
+   "site": "europepmc",
+   "title": "A Weekly Session of Jumping Interval Training Effectively Enhances Aerobic, Anaerobic, and Jumping Performance in Aerobic Gymnastics",
+   "preview_ids": [
+    1962
+   ],
+   "button_id": 1963,
+   "publish_at": "2026-12-26T17:00:00+05:00",
+   "label": "Shom (17:00)",
+   "auto": true,
+   "created": "2026-12-26T16:10:47.535659+05:00",
+   "media": false
   }
  },
  "last_site": "https://www.thegymter.net/feed/",
