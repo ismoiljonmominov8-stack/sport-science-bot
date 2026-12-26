@@ -402,7 +402,8 @@
   "https://gymnasticscoaching.com/2026/12/25/deck-the-halls-with-blythe-ollie/",
   "https://doi.org/10.3390/ijerph22010013",
   "https://thegymter.net/2026/12/06/2027-top-12-series-2-results/",
-  "https://doi.org/10.5114/jhk/193536"
+  "https://doi.org/10.5114/jhk/193536",
+  "https://gymnasticscoaching.com/2026/12/26/training-katelyn-lia-monica-ruby-tatum-alice/"
  ],
  "offset": 703888960,
  "drafts": {
@@ -628,7 +629,7 @@
    "media": false
   },
   "2026-12-26_isha": {
-   "status": "pending",
+   "status": "published",
    "link": "https://gymnasticscoaching.com/2026/12/26/training-katelyn-lia-monica-ruby-tatum-alice/",
    "site": "https://www.gymnasticscoaching.com/feed/",
    "title": "training – Katelyn, Lia-Monica, Ruby, Tatum, Alice",
@@ -643,7 +644,7 @@
    "media": true
   }
  },
- "last_site": "europepmc",
+ "last_site": "https://www.gymnasticscoaching.com/feed/",
  "prayer_times": {
   "2026-12-25": {
    "Fajr": "06:07",
