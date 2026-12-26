@@ -640,6 +640,21 @@
    "auto": true,
    "created": "2026-12-26T05:15:24.186276+05:00",
    "media": true
+  },
+  "2026-12-26_dhuhr": {
+   "status": "pending",
+   "link": "https://doi.org/10.3390/ijerph22010013",
+   "site": "europepmc",
+   "title": "Knowledge and Communication About the Menstrual Cycle Among Rhythmic Gymnasts, Ballerinas, and Dancers",
+   "preview_ids": [
+    1956
+   ],
+   "button_id": 1957,
+   "publish_at": "2026-12-26T12:23:00+05:00",
+   "label": "Peshin (12:23)",
+   "auto": true,
+   "created": "2026-12-26T11:28:12.148311+05:00",
+   "media": true
   }
  },
  "last_site": "https://www.gymnasticscoaching.com/feed/",
