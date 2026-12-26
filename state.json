@@ -631,13 +631,13 @@
    "site": "https://www.thegymter.net/feed/",
    "title": "2027 Top 12 Series 2 Results",
    "preview_ids": [
-    1958
+    1960
    ],
-   "button_id": 1959,
+   "button_id": 1961,
    "publish_at": "2026-12-26T14:42:00+05:00",
    "label": "Asr (14:42)",
    "auto": true,
-   "created": "2026-12-26T13:51:13.899657+05:00",
+   "created": "2026-12-26T14:04:42.423464+05:00",
    "media": true
   }
  },
