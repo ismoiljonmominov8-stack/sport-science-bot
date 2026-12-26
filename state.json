@@ -399,7 +399,8 @@
   "https://www.intlgymnast.com/main/youth-olympic-games-finalist-samuel-wachter-of-austria-i-thrive-on-competition/",
   "https://gymnasticscoaching.com/2026/12/25/merry-christmas-happy-holidays-2/",
   "https://doi.org/10.1186/s40337-025-01218-w",
-  "https://gymnasticscoaching.com/2026/12/25/deck-the-halls-with-blythe-ollie/"
+  "https://gymnasticscoaching.com/2026/12/25/deck-the-halls-with-blythe-ollie/",
+  "https://doi.org/10.3390/ijerph22010013"
  ],
  "offset": 703888960,
  "drafts": {
@@ -627,7 +628,7 @@
    "media": true
   },
   "2026-12-26_dhuhr": {
-   "status": "pending",
+   "status": "published",
    "link": "https://doi.org/10.3390/ijerph22010013",
    "site": "europepmc",
    "title": "Knowledge and Communication About the Menstrual Cycle Among Rhythmic Gymnasts, Ballerinas, and Dancers",
@@ -642,7 +643,7 @@
    "media": true
   }
  },
- "last_site": "https://www.gymnasticscoaching.com/feed/",
+ "last_site": "europepmc",
  "prayer_times": {
   "2026-12-25": {
    "Fajr": "06:07",
