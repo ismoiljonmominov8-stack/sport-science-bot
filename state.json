@@ -403,7 +403,8 @@
   "https://doi.org/10.3390/ijerph22010013",
   "https://thegymter.net/2026/12/06/2027-top-12-series-2-results/",
   "https://doi.org/10.5114/jhk/193536",
-  "https://gymnasticscoaching.com/2026/12/26/training-katelyn-lia-monica-ruby-tatum-alice/"
+  "https://gymnasticscoaching.com/2026/12/26/training-katelyn-lia-monica-ruby-tatum-alice/",
+  "https://thegymter.net/2026/12/01/2026-2027-european-club-cup-round-2-results/"
  ],
  "offset": 703888960,
  "drafts": {
@@ -629,7 +630,7 @@
    "media": true
   },
   "2026-12-27_fajr": {
-   "status": "pending",
+   "status": "published",
    "link": "https://thegymter.net/2026/12/01/2026-2027-european-club-cup-round-2-results/",
    "site": "https://www.thegymter.net/feed/",
    "title": "2026-2027 European Club Cup Round 2 Results",
@@ -644,7 +645,7 @@
    "media": true
   }
  },
- "last_site": "https://www.gymnasticscoaching.com/feed/",
+ "last_site": "https://www.thegymter.net/feed/",
  "prayer_times": {
   "2026-12-26": {
    "Fajr": "06:08",
