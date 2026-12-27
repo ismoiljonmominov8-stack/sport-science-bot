@@ -405,7 +405,8 @@
   "https://doi.org/10.5114/jhk/193536",
   "https://gymnasticscoaching.com/2026/12/26/training-katelyn-lia-monica-ruby-tatum-alice/",
   "https://thegymter.net/2026/12/01/2026-2027-european-club-cup-round-2-results/",
-  "https://gymnasticscoaching.com/2026/12/27/straddle-cast-handstand-for-beginners/"
+  "https://gymnasticscoaching.com/2026/12/27/straddle-cast-handstand-for-beginners/",
+  "https://thegymter.net/2026/11/30/2026-slovenian-championships-mens-results/"
  ],
  "offset": 703888960,
  "drafts": {
@@ -630,7 +631,7 @@
    "media": true
   },
   "2026-12-27_asr": {
-   "status": "pending",
+   "status": "published",
    "link": "https://thegymter.net/2026/11/30/2026-slovenian-championships-mens-results/",
    "site": "https://www.thegymter.net/feed/",
    "title": "2026 Slovenian Championships Men’s Results",
@@ -645,7 +646,7 @@
    "media": true
   }
  },
- "last_site": "https://www.gymnasticscoaching.com/feed/",
+ "last_site": "https://www.thegymter.net/feed/",
  "prayer_times": {
   "2026-12-26": {
    "Fajr": "06:08",
