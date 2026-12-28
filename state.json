@@ -414,24 +414,6 @@
  ],
  "offset": 703888960,
  "drafts": {
-  "2026-12-25_asr": {
-   "status": "published",
-   "link": "https://www.intlgymnast.com/main/youth-olympic-games-finalist-samuel-wachter-of-austria-i-thrive-on-competition/",
-   "site": "https://www.intlgymnast.com/",
-   "title": "Youth Olympic Games finalist Samuel Wachter of Austria: ‘I thrive on competition’",
-   "preview_ids": [
-    1930,
-    1931,
-    1932,
-    1933
-   ],
-   "button_id": 1934,
-   "publish_at": "2026-12-25T14:41:00+05:00",
-   "label": "Asr (14:41)",
-   "auto": true,
-   "created": "2026-12-25T13:51:44.214231+05:00",
-   "media": true
-  },
   "2026-12-25_maghrib": {
    "status": "published",
    "link": "https://gymnasticscoaching.com/2026/12/25/merry-christmas-happy-holidays-2/",
@@ -659,13 +641,13 @@
    "site": "europepmc",
    "title": "Empowering Physical Functions in Older Women With Sarcopenia Through Aomori Gymnastics: A Prospective, Observational, Nested Case-Control Study in Aomori Prefecture",
    "preview_ids": [
-    2010
+    2012
    ],
-   "button_id": 2011,
+   "button_id": 2013,
    "publish_at": "2026-12-28T14:43:00+05:00",
    "label": "Asr (14:43)",
    "auto": true,
-   "created": "2026-12-28T13:53:39.194052+05:00",
+   "created": "2026-12-28T14:08:30.046932+05:00",
    "media": false
   }
  },
