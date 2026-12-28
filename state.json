@@ -412,7 +412,8 @@
   "https://www.intlgymnast.com/main/motivated-and-determined-mexican-gymnast-alexa-moreno-is-training-to-compete-at-her-fourth-olympic-games/",
   "https://gymnasticscoaching.com/2026/12/26/julien-di-biase-new-world-gymnastics-secretary-general/",
   "https://doi.org/10.7759/cureus.79988",
-  "https://www.intlgymnast.com/interviews/youth-olympic-games-finalist-samuel-wachter-of-austria-i-thrive-on-competition/"
+  "https://www.intlgymnast.com/interviews/youth-olympic-games-finalist-samuel-wachter-of-austria-i-thrive-on-competition/",
+  "https://doi.org/10.3390/jfmk9040255"
  ],
  "offset": 703888960,
  "drafts": {
@@ -640,7 +641,7 @@
    "media": true
   },
   "2026-12-28_isha": {
-   "status": "pending",
+   "status": "published",
    "link": "https://doi.org/10.3390/jfmk9040255",
    "site": "europepmc",
    "title": "Strength Proxies Explain Balance Task Performance by Proximity to Peak Height Velocity in Young Acrobatic Gymnasts",
@@ -657,7 +658,7 @@
    "media": true
   }
  },
- "last_site": "https://www.intlgymnast.com/",
+ "last_site": "europepmc",
  "prayer_times": {
   "2026-12-27": {
    "Fajr": "06:08",
