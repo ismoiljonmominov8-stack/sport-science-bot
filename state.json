@@ -416,21 +416,6 @@
  ],
  "offset": 703888960,
  "drafts": {
-  "2026-12-25_isha": {
-   "status": "published",
-   "link": "https://doi.org/10.1186/s40337-025-01218-w",
-   "site": "europepmc",
-   "title": "Evaluating the prevalence of eating disorder risk and low energy availability risk in collegiate athletes",
-   "preview_ids": [
-    1948
-   ],
-   "button_id": 1949,
-   "publish_at": "2026-12-25T18:33:00+05:00",
-   "label": "Xufton (18:33)",
-   "auto": true,
-   "created": "2026-12-25T17:45:19.792005+05:00",
-   "media": false
-  },
   "2026-12-26_fajr": {
    "status": "published",
    "link": "https://gymnasticscoaching.com/2026/12/25/deck-the-halls-with-blythe-ollie/",
@@ -652,6 +637,23 @@
    "label": "Shom (17:01)",
    "auto": true,
    "created": "2026-12-28T16:13:19.695939+05:00",
+   "media": true
+  },
+  "2026-12-28_isha": {
+   "status": "pending",
+   "link": "https://doi.org/10.3390/jfmk9040255",
+   "site": "europepmc",
+   "title": "Strength Proxies Explain Balance Task Performance by Proximity to Peak Height Velocity in Young Acrobatic Gymnasts",
+   "preview_ids": [
+    2024,
+    2025,
+    2026
+   ],
+   "button_id": 2027,
+   "publish_at": "2026-12-28T18:35:00+05:00",
+   "label": "Xufton (18:35)",
+   "auto": true,
+   "created": "2026-12-28T17:48:27.975812+05:00",
    "media": true
   }
  },
