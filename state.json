@@ -411,7 +411,8 @@
   "https://doi.org/10.3389/fmed.2025.1584965",
   "https://www.intlgymnast.com/main/motivated-and-determined-mexican-gymnast-alexa-moreno-is-training-to-compete-at-her-fourth-olympic-games/",
   "https://gymnasticscoaching.com/2026/12/26/julien-di-biase-new-world-gymnastics-secretary-general/",
-  "https://doi.org/10.7759/cureus.79988"
+  "https://doi.org/10.7759/cureus.79988",
+  "https://www.intlgymnast.com/interviews/youth-olympic-games-finalist-samuel-wachter-of-austria-i-thrive-on-competition/"
  ],
  "offset": 703888960,
  "drafts": {
@@ -636,7 +637,7 @@
    "media": false
   },
   "2026-12-28_maghrib": {
-   "status": "pending",
+   "status": "published",
    "link": "https://www.intlgymnast.com/interviews/youth-olympic-games-finalist-samuel-wachter-of-austria-i-thrive-on-competition/",
    "site": "https://www.intlgymnast.com/",
    "title": "Youth Olympic Games finalist Samuel Wachter of Austria: ‘I thrive on competition’",
@@ -654,7 +655,7 @@
    "media": true
   }
  },
- "last_site": "europepmc",
+ "last_site": "https://www.intlgymnast.com/",
  "prayer_times": {
   "2026-12-27": {
    "Fajr": "06:08",
