@@ -650,6 +650,24 @@
    "auto": true,
    "created": "2026-12-28T13:53:39.194052+05:00",
    "media": false
+  },
+  "2026-12-28_maghrib": {
+   "status": "pending",
+   "link": "https://www.intlgymnast.com/interviews/youth-olympic-games-finalist-samuel-wachter-of-austria-i-thrive-on-competition/",
+   "site": "https://www.intlgymnast.com/",
+   "title": "Youth Olympic Games finalist Samuel Wachter of Austria: ‘I thrive on competition’",
+   "preview_ids": [
+    2014,
+    2015,
+    2016,
+    2017
+   ],
+   "button_id": 2018,
+   "publish_at": "2026-12-28T17:01:00+05:00",
+   "label": "Shom (17:01)",
+   "auto": true,
+   "created": "2026-12-28T16:11:01.874578+05:00",
+   "media": true
   }
  },
  "last_site": "europepmc",
