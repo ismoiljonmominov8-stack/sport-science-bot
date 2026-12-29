@@ -419,21 +419,6 @@
  ],
  "offset": 703888960,
  "drafts": {
-  "2026-12-26_asr": {
-   "status": "published",
-   "link": "https://thegymter.net/2026/12/06/2027-top-12-series-2-results/",
-   "site": "https://www.thegymter.net/feed/",
-   "title": "2027 Top 12 Series 2 Results",
-   "preview_ids": [
-    1960
-   ],
-   "button_id": 1961,
-   "publish_at": "2026-12-26T14:42:00+05:00",
-   "label": "Asr (14:42)",
-   "auto": true,
-   "created": "2026-12-26T14:04:42.423464+05:00",
-   "media": true
-  },
   "2026-12-26_maghrib": {
    "status": "published",
    "link": "https://doi.org/10.5114/jhk/193536",
