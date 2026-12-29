@@ -414,7 +414,8 @@
   "https://doi.org/10.7759/cureus.79988",
   "https://www.intlgymnast.com/interviews/youth-olympic-games-finalist-samuel-wachter-of-austria-i-thrive-on-competition/",
   "https://doi.org/10.3390/jfmk9040255",
-  "https://gymnasticscoaching.com/2026/12/28/every-gaylord-variation/"
+  "https://gymnasticscoaching.com/2026/12/28/every-gaylord-variation/",
+  "https://doi.org/10.17179/excli2024-7980"
  ],
  "offset": 703888960,
  "drafts": {
@@ -643,7 +644,7 @@
    "media": false
   },
   "2026-12-29_dhuhr": {
-   "status": "pending",
+   "status": "published",
    "link": "https://doi.org/10.17179/excli2024-7980",
    "site": "europepmc",
    "title": "Characterizing psychological states in professional athletes through EEG: sex-based differences",
@@ -658,7 +659,7 @@
    "media": true
   }
  },
- "last_site": "https://www.gymnasticscoaching.com/feed/",
+ "last_site": "europepmc",
  "prayer_times": {
   "2026-12-28": {
    "Fajr": "06:08",
