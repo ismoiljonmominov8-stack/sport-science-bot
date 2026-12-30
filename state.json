@@ -662,6 +662,21 @@
    "auto": true,
    "created": "2026-12-29T17:42:36.636940+05:00",
    "media": false
+  },
+  "2026-12-30_fajr": {
+   "status": "pending",
+   "link": "https://doi.org/10.1007/s00402-024-05635-5",
+   "site": "europepmc",
+   "title": "Management of osteochondritis dissecans lesions of the elbow including return to sport remains variable among orthopaedic surgeons",
+   "preview_ids": [
+    2048
+   ],
+   "button_id": 2049,
+   "publish_at": "2026-12-30T06:09:00+05:00",
+   "label": "Bomdod (06:09)",
+   "auto": true,
+   "created": "2026-12-30T05:10:44.225078+05:00",
+   "media": false
   }
  },
  "last_site": "https://www.gymnasticscoaching.com/feed/",
