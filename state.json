@@ -664,6 +664,24 @@
    "auto": true,
    "created": "2026-12-30T11:30:28.207611+05:00",
    "media": true
+  },
+  "2026-12-30_asr": {
+   "status": "pending",
+   "link": "https://doi.org/10.3390/biomedicines12122767",
+   "site": "europepmc",
+   "title": "Effectiveness of Bobath Therapy vs. Conventional Medical Gymnastics in Psycho-Social and Cognitive Status Improvement in Children with Mild Neurodevelopmental Delay: A Randomized Double-Blinded Prospective Cohort Study",
+   "preview_ids": [
+    2054,
+    2055,
+    2056,
+    2057
+   ],
+   "button_id": 2058,
+   "publish_at": "2026-12-30T14:44:00+05:00",
+   "label": "Asr (14:44)",
+   "auto": true,
+   "created": "2026-12-30T13:47:34.909132+05:00",
+   "media": true
   }
  },
  "last_site": "https://www.gymnasticscoaching.com/feed/",
