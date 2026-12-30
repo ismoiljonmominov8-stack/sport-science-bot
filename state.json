@@ -420,7 +420,8 @@
   "https://doi.org/10.3390/nu17010089",
   "https://gymnasticscoaching.com/2026/12/29/what-does-gymnastics-mean-to-you/",
   "https://doi.org/10.1007/s00402-024-05635-5",
-  "https://gymnasticscoaching.com/2026/12/29/maleah-pearson-rotterdam-worlds-videographer/"
+  "https://gymnasticscoaching.com/2026/12/29/maleah-pearson-rotterdam-worlds-videographer/",
+  "https://doi.org/10.3390/biomedicines12122767"
  ],
  "offset": 703888960,
  "drafts": {
@@ -651,7 +652,7 @@
    "media": true
   },
   "2026-12-30_asr": {
-   "status": "pending",
+   "status": "published",
    "link": "https://doi.org/10.3390/biomedicines12122767",
    "site": "europepmc",
    "title": "Effectiveness of Bobath Therapy vs. Conventional Medical Gymnastics in Psycho-Social and Cognitive Status Improvement in Children with Mild Neurodevelopmental Delay: A Randomized Double-Blinded Prospective Cohort Study",
@@ -669,7 +670,7 @@
    "media": true
   }
  },
- "last_site": "https://www.gymnasticscoaching.com/feed/",
+ "last_site": "europepmc",
  "prayer_times": {
   "2026-12-29": {
    "Fajr": "06:09",
