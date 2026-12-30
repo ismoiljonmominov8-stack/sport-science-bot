@@ -419,7 +419,8 @@
   "https://gymnasticscoaching.com/2026/12/28/some-gymnasts-turning-senior-2027/",
   "https://doi.org/10.3390/nu17010089",
   "https://gymnasticscoaching.com/2026/12/29/what-does-gymnastics-mean-to-you/",
-  "https://doi.org/10.1007/s00402-024-05635-5"
+  "https://doi.org/10.1007/s00402-024-05635-5",
+  "https://gymnasticscoaching.com/2026/12/29/maleah-pearson-rotterdam-worlds-videographer/"
  ],
  "offset": 703888960,
  "drafts": {
@@ -650,7 +651,7 @@
    "media": false
   },
   "2026-12-30_dhuhr": {
-   "status": "pending",
+   "status": "published",
    "link": "https://gymnasticscoaching.com/2026/12/29/maleah-pearson-rotterdam-worlds-videographer/",
    "site": "https://www.gymnasticscoaching.com/feed/",
    "title": "Maleah Pearson – Rotterdam Worlds videographer",
@@ -665,7 +666,7 @@
    "media": true
   }
  },
- "last_site": "europepmc",
+ "last_site": "https://www.gymnasticscoaching.com/feed/",
  "prayer_times": {
   "2026-12-29": {
    "Fajr": "06:09",
