@@ -677,13 +677,6 @@
  },
  "last_site": "https://www.gymnasticscoaching.com/feed/",
  "prayer_times": {
-  "2026-12-30": {
-   "Fajr": "06:09",
-   "Dhuhr": "12:25",
-   "Asr": "14:44",
-   "Maghrib": "17:03",
-   "Isha": "18:37"
-  },
   "2026-12-31": {
    "Fajr": "06:09",
    "Dhuhr": "12:26",
@@ -697,6 +690,13 @@
    "Asr": "14:46",
    "Maghrib": "17:04",
    "Isha": "18:38"
+  },
+  "2027-01-02": {
+   "Fajr": "06:10",
+   "Dhuhr": "12:27",
+   "Asr": "14:47",
+   "Maghrib": "17:05",
+   "Isha": "18:39"
   }
  }
 }
