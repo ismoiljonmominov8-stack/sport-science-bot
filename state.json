@@ -423,7 +423,8 @@
   "https://gymnasticscoaching.com/2026/12/29/maleah-pearson-rotterdam-worlds-videographer/",
   "https://doi.org/10.3390/biomedicines12122767",
   "https://gymnasticscoaching.com/2026/12/30/highest-e-scores-rotterdam-worlds-2026/",
-  "https://doi.org/10.3390/jfmk9040253"
+  "https://doi.org/10.3390/jfmk9040253",
+  "https://www.intlgymnast.com/interviews/motivated-and-determined-mexican-gymnast-alexa-moreno-is-training-to-compete-at-her-fourth-olympic-games/"
  ],
  "offset": 703888960,
  "drafts": {
@@ -653,7 +654,7 @@
    "media": true
   },
   "2026-12-31_fajr": {
-   "status": "pending",
+   "status": "published",
    "link": "https://www.intlgymnast.com/interviews/motivated-and-determined-mexican-gymnast-alexa-moreno-is-training-to-compete-at-her-fourth-olympic-games/",
    "site": "https://www.intlgymnast.com/",
    "title": "Motivated and determined, Mexican gymnast Alexa Moreno is training to compete at her fourth Olympic Games",
@@ -671,7 +672,7 @@
    "media": true
   }
  },
- "last_site": "europepmc",
+ "last_site": "https://www.intlgymnast.com/",
  "prayer_times": {
   "2026-12-30": {
    "Fajr": "06:09",
