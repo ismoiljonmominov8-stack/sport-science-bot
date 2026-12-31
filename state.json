@@ -426,7 +426,8 @@
   "https://doi.org/10.3390/jfmk9040253",
   "https://www.intlgymnast.com/interviews/motivated-and-determined-mexican-gymnast-alexa-moreno-is-training-to-compete-at-her-fourth-olympic-games/",
   "https://doi.org/10.3390/jfmk9040252",
-  "https://www.intlgymnast.com/main/2026-gymnastics-year-in-review-a-to-z/"
+  "https://www.intlgymnast.com/main/2026-gymnastics-year-in-review-a-to-z/",
+  "https://doi.org/10.7759/cureus.74903"
  ],
  "offset": 703888960,
  "drafts": {
@@ -660,7 +661,7 @@
    "media": true
   },
   "2026-12-31_maghrib": {
-   "status": "pending",
+   "status": "published",
    "link": "https://doi.org/10.7759/cureus.74903",
    "site": "europepmc",
    "title": "Pediatric Hospitalization Due to Trampoline-Related Injuries in the United States During 2019",
@@ -675,7 +676,7 @@
    "media": false
   }
  },
- "last_site": "https://www.intlgymnast.com/",
+ "last_site": "europepmc",
  "prayer_times": {
   "2026-12-30": {
    "Fajr": "06:09",
