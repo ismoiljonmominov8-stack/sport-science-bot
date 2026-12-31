@@ -425,7 +425,8 @@
   "https://gymnasticscoaching.com/2026/12/30/highest-e-scores-rotterdam-worlds-2026/",
   "https://doi.org/10.3390/jfmk9040253",
   "https://www.intlgymnast.com/interviews/motivated-and-determined-mexican-gymnast-alexa-moreno-is-training-to-compete-at-her-fourth-olympic-games/",
-  "https://doi.org/10.3390/jfmk9040252"
+  "https://doi.org/10.3390/jfmk9040252",
+  "https://www.intlgymnast.com/main/2026-gymnastics-year-in-review-a-to-z/"
  ],
  "offset": 703888960,
  "drafts": {
@@ -659,7 +660,7 @@
    "media": true
   },
   "2026-12-31_asr": {
-   "status": "pending",
+   "status": "published",
    "link": "https://www.intlgymnast.com/main/2026-gymnastics-year-in-review-a-to-z/",
    "site": "https://www.intlgymnast.com/",
    "title": "2026 Gymnastics Year in Review: A to Z",
@@ -677,7 +678,7 @@
    "media": true
   }
  },
- "last_site": "europepmc",
+ "last_site": "https://www.intlgymnast.com/",
  "prayer_times": {
   "2026-12-30": {
    "Fajr": "06:09",
