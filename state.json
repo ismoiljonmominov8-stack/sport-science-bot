@@ -661,17 +661,17 @@
   },
   "2026-12-31_maghrib": {
    "status": "pending",
-   "link": "https://doi.org/10.70252/incc1951",
+   "link": "https://doi.org/10.7759/cureus.74903",
    "site": "europepmc",
-   "title": "Distinct Visual Processing Patterns in Female Elite Athletes: A Comparative Study of Gymnastics, Soccer, and Esports Using Visual P300 Event-Related Potentials",
+   "title": "Pediatric Hospitalization Due to Trampoline-Related Injuries in the United States During 2019",
    "preview_ids": [
-    2098
+    2100
    ],
-   "button_id": 2099,
+   "button_id": 2101,
    "publish_at": "2026-12-31T17:03:00+05:00",
    "label": "Shom (17:03)",
    "auto": true,
-   "created": "2026-12-31T16:09:22.936841+05:00",
+   "created": "2026-12-31T16:21:21.880664+05:00",
    "media": false
   }
  },
