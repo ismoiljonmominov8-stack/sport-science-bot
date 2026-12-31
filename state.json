@@ -653,6 +653,24 @@
    "auto": true,
    "created": "2026-12-31T05:18:35.409051+05:00",
    "media": true
+  },
+  "2026-12-31_dhuhr": {
+   "status": "pending",
+   "link": "https://doi.org/10.3390/jfmk9040252",
+   "site": "europepmc",
+   "title": "Spine Kinematics Behavior During the Handstand Posture: A Biplanar Radiographic Analysis",
+   "preview_ids": [
+    2083,
+    2084,
+    2085,
+    2086
+   ],
+   "button_id": 2087,
+   "publish_at": "2026-12-31T12:26:00+05:00",
+   "label": "Peshin (12:26)",
+   "auto": true,
+   "created": "2026-12-31T11:28:09.107684+05:00",
+   "media": true
   }
  },
  "last_site": "https://www.intlgymnast.com/",
