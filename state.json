@@ -430,7 +430,8 @@
   "https://doi.org/10.7759/cureus.74903",
   "https://gymnasticscoaching.com/2026/12/31/mens-2026-gymnastics-roundup/",
   "https://doi.org/10.70252/incc1951",
-  "https://gymnasticscoaching.com/2026/12/30/olga-mostepanova-floor/"
+  "https://gymnasticscoaching.com/2026/12/30/olga-mostepanova-floor/",
+  "https://doi.org/10.3390/children11111384"
  ],
  "offset": 703888960,
  "drafts": {
@@ -662,7 +663,7 @@
    "media": true
   },
   "2027-01-01_asr": {
-   "status": "pending",
+   "status": "published",
    "link": "https://doi.org/10.3390/children11111384",
    "site": "europepmc",
    "title": "High Serum Irisin Concentration Is Associated with More Disturbed Behavioural Eating Pattern in Adolescent Rhythmic Gymnasts",
@@ -677,7 +678,7 @@
    "media": true
   }
  },
- "last_site": "https://www.gymnasticscoaching.com/feed/",
+ "last_site": "europepmc",
  "prayer_times": {
   "2026-12-31": {
    "Fajr": "06:09",
