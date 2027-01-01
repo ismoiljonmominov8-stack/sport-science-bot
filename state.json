@@ -431,7 +431,8 @@
   "https://gymnasticscoaching.com/2026/12/31/mens-2026-gymnastics-roundup/",
   "https://doi.org/10.70252/incc1951",
   "https://gymnasticscoaching.com/2026/12/30/olga-mostepanova-floor/",
-  "https://doi.org/10.3390/children11111384"
+  "https://doi.org/10.3390/children11111384",
+  "https://gymnasticscoaching.com/2027/01/01/2026-gymnastics-year-in-review-a-to-z/"
  ],
  "offset": 703888960,
  "drafts": {
@@ -661,7 +662,7 @@
    "media": true
   },
   "2027-01-01_maghrib": {
-   "status": "pending",
+   "status": "published",
    "link": "https://gymnasticscoaching.com/2027/01/01/2026-gymnastics-year-in-review-a-to-z/",
    "site": "https://www.gymnasticscoaching.com/feed/",
    "title": "2026 Gymnastics Year in Review: A to Z",
@@ -677,7 +678,7 @@
    "media": true
   }
  },
- "last_site": "europepmc",
+ "last_site": "https://www.gymnasticscoaching.com/feed/",
  "prayer_times": {
   "2026-12-31": {
    "Fajr": "06:09",
