@@ -675,6 +675,24 @@
    "auto": true,
    "created": "2027-01-01T11:30:25.284873+05:00",
    "media": true
+  },
+  "2027-01-01_asr": {
+   "status": "pending",
+   "link": "https://doi.org/10.1371/journal.pone.0312555",
+   "site": "europepmc",
+   "title": "Somatotype, anthropometric characteristics, body composition, and global flexibility range in artistic gymnasts and sport hoop athletes",
+   "preview_ids": [
+    2112,
+    2113,
+    2114,
+    2115
+   ],
+   "button_id": 2116,
+   "publish_at": "2027-01-01T14:46:00+05:00",
+   "label": "Asr (14:46)",
+   "auto": true,
+   "created": "2027-01-01T13:50:31.846542+05:00",
+   "media": true
   }
  },
  "last_site": "https://www.gymnasticscoaching.com/feed/",
