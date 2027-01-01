@@ -674,6 +674,21 @@
    "auto": true,
    "created": "2027-01-01T05:13:12.082287+05:00",
    "media": false
+  },
+  "2027-01-01_dhuhr": {
+   "status": "pending",
+   "link": "https://gymnasticscoaching.com/2026/12/30/olga-mostepanova-floor/",
+   "site": "https://www.gymnasticscoaching.com/feed/",
+   "title": "Olga Mostepanova – Floor",
+   "preview_ids": [
+    2110
+   ],
+   "button_id": 2111,
+   "publish_at": "2027-01-01T12:26:00+05:00",
+   "label": "Peshin (12:26)",
+   "auto": true,
+   "created": "2027-01-01T11:30:25.284873+05:00",
+   "media": true
   }
  },
  "last_site": "europepmc",
