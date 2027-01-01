@@ -676,6 +676,22 @@
    "auto": true,
    "created": "2027-01-01T13:54:18.488465+05:00",
    "media": true
+  },
+  "2027-01-01_maghrib": {
+   "status": "pending",
+   "link": "https://gymnasticscoaching.com/2027/01/01/2026-gymnastics-year-in-review-a-to-z/",
+   "site": "https://www.gymnasticscoaching.com/feed/",
+   "title": "2026 Gymnastics Year in Review: A to Z",
+   "preview_ids": [
+    2119,
+    2120
+   ],
+   "button_id": 2121,
+   "publish_at": "2027-01-01T17:04:00+05:00",
+   "label": "Shom (17:04)",
+   "auto": true,
+   "created": "2027-01-01T16:05:28.896356+05:00",
+   "media": true
   }
  },
  "last_site": "europepmc",
