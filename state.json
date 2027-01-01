@@ -673,6 +673,21 @@
    "auto": true,
    "created": "2026-12-31T17:44:21.369930+05:00",
    "media": true
+  },
+  "2027-01-01_fajr": {
+   "status": "pending",
+   "link": "https://doi.org/10.70252/incc1951",
+   "site": "europepmc",
+   "title": "Distinct Visual Processing Patterns in Female Elite Athletes: A Comparative Study of Gymnastics, Soccer, and Esports Using Visual P300 Event-Related Potentials",
+   "preview_ids": [
+    2106
+   ],
+   "button_id": 2107,
+   "publish_at": "2027-01-01T06:09:00+05:00",
+   "label": "Bomdod (06:09)",
+   "auto": true,
+   "created": "2027-01-01T05:11:22.237962+05:00",
+   "media": false
   }
  },
  "last_site": "https://www.gymnasticscoaching.com/feed/",
