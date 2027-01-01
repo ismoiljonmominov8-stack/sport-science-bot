@@ -432,7 +432,8 @@
   "https://doi.org/10.70252/incc1951",
   "https://gymnasticscoaching.com/2026/12/30/olga-mostepanova-floor/",
   "https://doi.org/10.3390/children11111384",
-  "https://gymnasticscoaching.com/2027/01/01/2026-gymnastics-year-in-review-a-to-z/"
+  "https://gymnasticscoaching.com/2027/01/01/2026-gymnastics-year-in-review-a-to-z/",
+  "https://doi.org/10.1038/s41598-024-76889-7"
  ],
  "offset": 703888960,
  "drafts": {
@@ -663,7 +664,7 @@
    "media": true
   },
   "2027-01-01_isha": {
-   "status": "pending",
+   "status": "published",
    "link": "https://doi.org/10.1038/s41598-024-76889-7",
    "site": "europepmc",
    "title": "Run-up velocity and jumping ground reaction force of Chinese female gymnasts",
@@ -679,7 +680,7 @@
    "media": true
   }
  },
- "last_site": "https://www.gymnasticscoaching.com/feed/",
+ "last_site": "europepmc",
  "prayer_times": {
   "2026-12-31": {
    "Fajr": "06:09",
