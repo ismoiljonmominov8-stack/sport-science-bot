@@ -676,6 +676,22 @@
    "auto": true,
    "created": "2027-01-01T16:05:28.896356+05:00",
    "media": true
+  },
+  "2027-01-01_isha": {
+   "status": "pending",
+   "link": "https://doi.org/10.1038/s41598-024-76889-7",
+   "site": "europepmc",
+   "title": "Run-up velocity and jumping ground reaction force of Chinese female gymnasts",
+   "preview_ids": [
+    2125,
+    2126
+   ],
+   "button_id": 2127,
+   "publish_at": "2027-01-01T18:38:00+05:00",
+   "label": "Xufton (18:38)",
+   "auto": true,
+   "created": "2027-01-01T17:47:56.830449+05:00",
+   "media": true
   }
  },
  "last_site": "https://www.gymnasticscoaching.com/feed/",
