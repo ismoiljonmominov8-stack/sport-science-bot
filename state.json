@@ -684,6 +684,22 @@
    "auto": true,
    "created": "2027-01-02T13:59:21.823027+05:00",
    "media": true
+  },
+  "2027-01-02_maghrib": {
+   "status": "pending",
+   "link": "https://gymnasticscoaching.com/2027/01/02/building-stronger-gymnasts-through-progressive-training-techniques/",
+   "site": "https://www.gymnasticscoaching.com/feed/",
+   "title": "Building Stronger Gymnasts Through Progressive Training Techniques",
+   "preview_ids": [
+    2145,
+    2146
+   ],
+   "button_id": 2147,
+   "publish_at": "2027-01-02T17:05:00+05:00",
+   "label": "Shom (17:05)",
+   "auto": true,
+   "created": "2027-01-02T16:14:27.826252+05:00",
+   "media": true
   }
  },
  "last_site": "https://www.thegymter.net/feed/",
