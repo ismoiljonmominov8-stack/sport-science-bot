@@ -678,6 +678,24 @@
    "auto": true,
    "created": "2027-01-01T17:56:17.366092+05:00",
    "media": true
+  },
+  "2027-01-02_fajr": {
+   "status": "pending",
+   "link": "https://www.insidegymnastics.com/news-features/empowerment-through-athletics-spieth-spotlight-jade-carey/",
+   "site": "https://www.insidegymnastics.com/feed/",
+   "title": "Empowerment Through Athletics (ETA) Presented By Spieth: The Jade Carey Era!",
+   "preview_ids": [
+    2131,
+    2132,
+    2133,
+    2134
+   ],
+   "button_id": 2135,
+   "publish_at": "2027-01-02T06:10:00+05:00",
+   "label": "Bomdod (06:10)",
+   "auto": true,
+   "created": "2027-01-02T05:12:43.729769+05:00",
+   "media": true
   }
  },
  "last_site": "europepmc",
