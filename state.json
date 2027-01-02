@@ -435,7 +435,8 @@
   "https://gymnasticscoaching.com/2027/01/01/2026-gymnastics-year-in-review-a-to-z/",
   "https://doi.org/10.1038/s41598-024-76889-7",
   "https://www.insidegymnastics.com/news-features/empowerment-through-athletics-spieth-spotlight-jade-carey/",
-  "https://doi.org/10.1038/s41598-024-76150-1"
+  "https://doi.org/10.1038/s41598-024-76150-1",
+  "https://thegymter.net/2027/01/02/the-best-wag-scores-in-2026/"
  ],
  "offset": 703888960,
  "drafts": {
@@ -670,7 +671,7 @@
    "media": true
   },
   "2027-01-02_asr": {
-   "status": "pending",
+   "status": "published",
    "link": "https://thegymter.net/2027/01/02/the-best-wag-scores-in-2026/",
    "site": "https://www.thegymter.net/feed/",
    "title": "The Best WAG Scores in 2026",
@@ -685,7 +686,7 @@
    "media": true
   }
  },
- "last_site": "europepmc",
+ "last_site": "https://www.thegymter.net/feed/",
  "prayer_times": {
   "2027-01-01": {
    "Fajr": "06:09",
