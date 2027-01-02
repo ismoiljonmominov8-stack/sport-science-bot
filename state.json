@@ -434,7 +434,8 @@
   "https://doi.org/10.3390/children11111384",
   "https://gymnasticscoaching.com/2027/01/01/2026-gymnastics-year-in-review-a-to-z/",
   "https://doi.org/10.1038/s41598-024-76889-7",
-  "https://www.insidegymnastics.com/news-features/empowerment-through-athletics-spieth-spotlight-jade-carey/"
+  "https://www.insidegymnastics.com/news-features/empowerment-through-athletics-spieth-spotlight-jade-carey/",
+  "https://doi.org/10.1038/s41598-024-76150-1"
  ],
  "offset": 703888960,
  "drafts": {
@@ -669,7 +670,7 @@
    "media": true
   },
   "2027-01-02_dhuhr": {
-   "status": "pending",
+   "status": "published",
    "link": "https://doi.org/10.1038/s41598-024-76150-1",
    "site": "europepmc",
    "title": "Countermovement jump and reactive strength index of artistic gymnasts improve more with cluster-based plyometric training than with traditional methods",
@@ -687,7 +688,7 @@
    "media": true
   }
  },
- "last_site": "https://www.insidegymnastics.com/feed/",
+ "last_site": "europepmc",
  "prayer_times": {
   "2027-01-01": {
    "Fajr": "06:09",
