@@ -439,24 +439,6 @@
  ],
  "offset": 703888960,
  "drafts": {
-  "2026-12-30_asr": {
-   "status": "published",
-   "link": "https://doi.org/10.3390/biomedicines12122767",
-   "site": "europepmc",
-   "title": "Effectiveness of Bobath Therapy vs. Conventional Medical Gymnastics in Psycho-Social and Cognitive Status Improvement in Children with Mild Neurodevelopmental Delay: A Randomized Double-Blinded Prospective Cohort Study",
-   "preview_ids": [
-    2054,
-    2055,
-    2056,
-    2057
-   ],
-   "button_id": 2058,
-   "publish_at": "2026-12-30T14:44:00+05:00",
-   "label": "Asr (14:44)",
-   "auto": true,
-   "created": "2026-12-30T13:47:34.909132+05:00",
-   "media": true
-  },
   "2026-12-30_maghrib": {
    "status": "published",
    "link": "https://gymnasticscoaching.com/2026/12/30/highest-e-scores-rotterdam-worlds-2026/",
@@ -685,6 +667,21 @@
    "label": "Peshin (12:27)",
    "auto": true,
    "created": "2027-01-02T11:30:07.864684+05:00",
+   "media": true
+  },
+  "2027-01-02_asr": {
+   "status": "pending",
+   "link": "https://thegymter.net/2027/01/02/the-best-wag-scores-in-2026/",
+   "site": "https://www.thegymter.net/feed/",
+   "title": "The Best WAG Scores in 2026",
+   "preview_ids": [
+    2141
+   ],
+   "button_id": 2142,
+   "publish_at": "2027-01-02T14:47:00+05:00",
+   "label": "Asr (14:47)",
+   "auto": true,
+   "created": "2027-01-02T13:55:18.109687+05:00",
    "media": true
   }
  },
