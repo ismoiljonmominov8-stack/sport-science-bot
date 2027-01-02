@@ -436,7 +436,8 @@
   "https://doi.org/10.1038/s41598-024-76889-7",
   "https://www.insidegymnastics.com/news-features/empowerment-through-athletics-spieth-spotlight-jade-carey/",
   "https://doi.org/10.1038/s41598-024-76150-1",
-  "https://thegymter.net/2027/01/02/the-best-wag-scores-in-2026/"
+  "https://thegymter.net/2027/01/02/the-best-wag-scores-in-2026/",
+  "https://gymnasticscoaching.com/2027/01/02/building-stronger-gymnasts-through-progressive-training-techniques/"
  ],
  "offset": 703888960,
  "drafts": {
@@ -671,7 +672,7 @@
    "media": true
   },
   "2027-01-02_maghrib": {
-   "status": "pending",
+   "status": "published",
    "link": "https://gymnasticscoaching.com/2027/01/02/building-stronger-gymnasts-through-progressive-training-techniques/",
    "site": "https://www.gymnasticscoaching.com/feed/",
    "title": "Building Stronger Gymnasts Through Progressive Training Techniques",
@@ -687,7 +688,7 @@
    "media": true
   }
  },
- "last_site": "https://www.thegymter.net/feed/",
+ "last_site": "https://www.gymnasticscoaching.com/feed/",
  "prayer_times": {
   "2027-01-01": {
    "Fajr": "06:09",
